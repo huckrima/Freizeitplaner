@@ -1,6 +1,6 @@
 # Entscheidungsprotokoll
 
-Stand: 2026-12-03. Quelle für D001–D008: ausdrückliche Vorgaben des Projektinhabers in Arbeitsauftrag 001; D009/D010: Arbeitsauftrag 002. Ihre Dokumentation ist keine zusätzliche Genehmigung der Ausarbeitung oder des Produkts.
+Stand: 2026-12-03. Quelle für D001–D008: ausdrückliche Vorgaben des Projektinhabers in Arbeitsauftrag 001; D009/D010: Arbeitsauftrag 002; D011/D012: Arbeitsauftrag 003. Ihre Dokumentation ist keine zusätzliche Genehmigung der Ausarbeitung oder des Produkts.
 
 ## Status und Fortschreibung
 
@@ -49,3 +49,22 @@ Neue verbindliche bzw. ausdrücklich freigegebene Entscheidungen erhalten die n�
 | R06 | 2026-12-03 | Arbeitsauftrag 003 auf Nutzungssituationen und Anforderungs-/MVP-Abgrenzung ausrichten | Vorläufige Empfehlung | Offene Forschungsfragen müssen vor Entwicklung sichtbar bleiben | Gesonderte Freigabe nötig; P03 nicht automatisch begonnen | Vorschlag Work / KI-Unterstützung; Entscheidung ausstehend durch huckrima |
 
 R02 wurde durch den ausdrücklichen Auftrag 002 aufgegriffen; dieser historische Empfehlungseintrag bleibt unverändert nachvollziehbar. Ausarbeitung und neue Empfehlungen aus RES-001 sind noch nicht fachlich angenommen. Nachweise: [Bericht 002](../reports/002-market-research.md), [Positionierungsoptionen](../02-research/product-positioning.md).
+
+## Fortschreibung aus Arbeitsauftrag 003
+
+| ID | Datum | Gegenstand | Status | Begründung | Auswirkungen | Entscheidungsträger |
+| --- | --- | --- | --- | --- | --- | --- |
+| D011 | 2026-12-03 | RES-001 als Grundlage akzeptieren und PR #4 regulär mergen | Ausdrücklich freigegeben und durchgeführt | Projektinhaber akzeptiert geprüften Head 89cd3e7168250d106d8bf1c15414cb4bfc35abcc auf erwarteter Basis dc2f609239bc576c60a7d5ee98d33421c801d61c | Merge 2e8f9f25bdacd370c39ec6c738a4122b5f60a9c5 und Dateibaum geprüft; Issue #3 geschlossen; historische Berichte erhalten; keine empirische Bestätigung, M02 teilweise offen | huckrima, Auftrag 003 |
+| D012 | 2026-12-03 | Vorbereitende REQ-001-Analyse mit bevorzugter Arbeitshypothese POS04 plus POS05 | Verbindliche Arbeitsgrundlage aus Auftrag 003, kein finaler Positionierungsbeschluss | Spontane Kontextwahl, flexible Planung und langfristige Interessenfindung gemeinsam konzipieren | P03-Vorbereitung trotz offener M02-Teilfragen erlaubt; Anforderungen/Varianten sind Entwurf; keine App-/Architektur-/Lizenzfreigabe, kein Merge des neuen PRs, 004 nicht automatisch | huckrima, Auftrag 003 |
+
+## Empfehlungen aus REQ-001 – nicht freigegeben
+
+| ID | Datum | Gegenstand | Status | Begründung | Auswirkungen bei Freigabe | Entscheidungsträger |
+| --- | --- | --- | --- | --- | --- | --- |
+| R07 | 2026-12-03 | Situationspriorität Z01/Z06 mit Budget-/Voraussetzungskontext Z03; Z02/Z04/Z05 sekundär | Vorläufige Empfehlung | Zwei getrennt nutzbare Kernpfade passen zum Auftrag; Nutzen nicht empirisch bestätigt | O01 vorbereiten; keine demografischen Personas oder abschließende Zielgruppenentscheidung | Vorschlag Work / KI-Unterstützung; huckrima entscheidet |
+| R08 | 2026-12-03 | Stark begrenzte MVP-Variante C mit 37 FR und 18 NFR als Pflichtkern vorschlagen | Vorläufige Empfehlung | Kontextwahl plus manuelle Woche wahrt POS04/POS05; A/B nur Umfangsalternativen bzw. Inkremente | O02 offen; keine Implementierungsfreigabe und keine automatische Aufnahme von Should/Could | Vorschlag Work / KI-Unterstützung; huckrima entscheidet |
+| R09 | 2026-12-03 | Harte Bedingungen, weiche Vorlieben und dreiwertige Voraussetzungen mit separater Klärung fachlich präzisieren | Vorläufige Empfehlung für Ausgestaltung | Unbekanntes darf nicht als erfüllt gelten und Grenzen dürfen nicht heimlich gelockert werden (bereits Auftragsvorgabe) | O05/O06/O14 vorbereiten; keine vollständige Gewichtungs-/Regellogik beschlossen | Vorschlag Work / KI-Unterstützung; huckrima entscheidet |
+| R10 | 2026-12-03 | 20 NFR als Qualitätsentwurf prüfen; offene Leistungsgrenze vor Abnahme festlegen | Vorläufige Empfehlung | Überprüfbare Kriterien statt unbelegter Leistungszusage | O08 offen; keine gemessenen Tests oder pauschale Normkonformität | Vorschlag Work / KI-Unterstützung; huckrima entscheidet |
+| R11 | 2026-12-03 | Nächsten Auftrag nach Sachentscheidungen auf P04-Fachkonzeption begrenzen | Vorläufige Empfehlung | Pflichtmerkmale, Zeit-/Kontext-/Konfliktregeln und Datenübergabe müssen fachlich klar sein | Gegebenenfalls zuerst offene Vorlagen entscheiden; kein automatischer Auftrag 004, keine Implementierung | Vorschlag Work / KI-Unterstützung; huckrima entscheidet |
+
+R06 wurde durch Auftrag 003 aufgegriffen; historische Empfehlungen bleiben nachvollziehbar. Neue Unterlagen: [Entscheidungsvorlagen](../03-requirements/decision-proposals.md), [MVP-Optionen](../03-requirements/mvp-options.md), [Bericht 003](../reports/003-product-requirements.md). Alle O01–O14 bleiben offen, sofern keine spätere ausdrückliche Sachentscheidung dokumentiert wird.

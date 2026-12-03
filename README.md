@@ -4,8 +4,8 @@
 
 Freizeitplaner ist ein Web-Anwendungsprojekt für persönliche Freizeitgestaltung, Interessenfindung und flexible Tages- und Wochenplanung. Aus passenden Ideen sollen konkrete, im eigenen Alltag umsetzbare Aktivitäten werden.
 
-**Status: Konzeptionsphase · P02 – Marktanalyse und Zielgruppen · Arbeitsauftrag 002 zur Prüfung.**
-Es gibt noch keine Anwendung, Installation oder veröffentlichte Produktversion. Die folgenden Möglichkeiten beschreiben die Produktvision, keine bereits verfügbaren Funktionen. P01/M01 wurden mit Arbeitsauftrag 002 fachlich angenommen; PR #2 ist kontrolliert gemergt. Die Recherche aus P02 wartet auf fachliche Prüfung.
+**Status: Konzeptionsphase · vorbereitende P03-Anforderungsanalyse · Arbeitsauftrag 003 zur Prüfung.**
+Es gibt noch keine Anwendung, Installation oder veröffentlichte Produktversion. Die folgenden Möglichkeiten beschreiben die Produktvision, keine bereits verfügbaren Funktionen. P01/M01 sind abgeschlossen. RES-001 wurde mit Arbeitsauftrag 003 als konzeptionelle Grundlage angenommen und PR #4 kontrolliert gemergt. M02 für endgültige Positionierung und Zielgruppenpriorisierung bleibt offen; die vorbereitende Anforderungsanalyse ist ausdrücklich erlaubt. Es besteht keine Implementierungsfreigabe.
 
 ## Die Idee
 
@@ -43,6 +43,14 @@ Die [Marktübersicht](docs/02-research/market-overview.md) und [Vergleichsmatrix
 [Methodik](docs/02-research/research-methodology.md) · [Wettbewerber](docs/02-research/competitor-analysis.md) · [Problemprüfung](docs/02-research/problem-validation.md) · [Zielgruppenhypothesen](docs/02-research/target-group-hypotheses.md) · [Positionierungen](docs/02-research/product-positioning.md) · [SWOT](docs/02-research/swot-analysis.md) · [Quellen](docs/02-research/sources.md) · [Bericht 002](docs/reports/002-market-research.md).
 
 Positionierung, Zielgruppenpriorität und MVP bleiben offen. Historische Initiierungsunterlagen beschreiben ihren damaligen Stand; der [Bericht 001](docs/reports/001-initiation.md) bleibt unverändert.
+
+## Anforderungsstand
+
+REQ-001 enthält 21 synthetische [Nutzungsszenarien](docs/03-requirements/use-cases.md), 59 [funktionale](docs/03-requirements/functional-requirements.md) und 20 [nichtfunktionale Anforderungen](docs/03-requirements/non-functional-requirements.md) sowie 79 zukünftige [Akzeptanzkriterien](docs/03-requirements/acceptance-criteria.md). Keine davon ist als bestandener Softwaretest zu verstehen.
+
+[Situations-/Zielgruppenempfehlung](docs/03-requirements/target-group-recommendation.md) · [Bedingungen und Präferenzen](docs/03-requirements/constraint-requirements.md) · [Drei MVP-Varianten](docs/03-requirements/mvp-options.md) · [Backlog und Releasevorschläge](docs/03-requirements/product-backlog.md) · [Rückverfolgbarkeit](docs/03-requirements/traceability-matrix.md) · [Entscheidungsvorlagen](docs/03-requirements/decision-proposals.md) · [Bericht 003](docs/reports/003-product-requirements.md).
+
+Empfehlung zur Prüfung: Variante C mit stark begrenzter manueller Tages-/Wochenstruktur zusätzlich zur kontextbezogenen Wahl. Der feste vorgeschlagene Kern umfasst 37 FR und 18 NFR; er ist nicht freigegeben. Die abschließende Zielgruppen-, Positionierungs- und MVP-Entscheidung liegt beim Projektinhaber. Historische Berichte bleiben unverändert.
 
 ## Mitarbeit
 

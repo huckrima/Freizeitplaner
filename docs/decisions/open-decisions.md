@@ -33,6 +33,21 @@ Alle O01–O14 bleiben offen. Die folgenden Rechercheergebnisse bereiten Entsche
 | O02 – MVP | Kontextwahl ist bereits am Markt; POS04/POS05 nur Empfehlungen | Zusatznutzen, minimale Kriterien und mögliche Planübernahme fachlich abgrenzen |
 | O05 – Empfehlungs-/Interessenlogik | Profile/Feedback existieren bei Hobby Finder; persönliche Freude wird nicht aus Erledigung abgeleitet | Bedingungen, unbekannte Werte, Ausschlüsse und freiwillige Erfahrung getrennt definieren |
 | O10 – Monetarisierung | Kostenlose, werbliche, Freemium-, Abo- und Buchungsmodelle beobachtet | Betrieb/Pflege und Zahlungsbereitschaft unbekannt; keine Modellfreigabe |
-| O12 – Merge-Methode | Regulärer Merge-Commit nur für PR #2 in Arbeitsauftrag 002 autorisiert | Allgemeiner Projektstandard bleibt gesondert offen |
+| O12 – Merge-Methode | Reguläre Merge-Commits für PR #2 bzw. PR #4 jeweils als Einzelfall in Auftrag 002 bzw. 003 autorisiert | Allgemeiner Projektstandard bleibt gesondert offen |
 
 Grundlagen: [Marktanalyse](../02-research/market-overview.md), [Problemprüfung](../02-research/problem-validation.md), [Zielgruppenhypothesen](../02-research/target-group-hypotheses.md), [Positionierungsoptionen](../02-research/product-positioning.md), [Empfehlungen R03–R06](decision-log.md). Keine Framework-, Architektur-, Lizenz- oder Hostingentscheidung getroffen.
+
+## Entscheidungsgrundlagen aus REQ-001 (2026-12-03)
+
+O01–O14 bleiben offen. RES-001 ist als Recherchegrundlage angenommen, M02 zu finaler Positionierung/Zielgruppenpriorität bleibt ausdrücklich offen. P03-Vorbereitung ist mit Auftrag 003 erlaubt, keine Implementierung. Vollständige Frage/Optionen/Vor-/Nachteile/Empfehlung/Auswirkungen/Evidenzlücken stehen in den [Entscheidungsvorlagen](../03-requirements/decision-proposals.md).
+
+| Entscheidung | Vorbereitete Grundlage | Noch nicht entschieden |
+| --- | --- | --- |
+| O01 | DP-O01: priorisierte Nutzungssituationen Z01/Z06 mit Kontext Z03, synthetische Vergleiche | Endgültige Priorität und empirischer Bedarf |
+| O02 | DP-O02: drei Varianten, C begrenzt mit exakt ausgewiesenem Kern empfohlen | Finale Variante, Scope und Implementierungsfreigabe |
+| O05 | DP-O05: Basisinteressen, harte/weiche Vorgaben, Unbekanntes und freiwillige Erfahrung getrennt | Vollständige Empfehlungs-/Bewertungs-/Gewichtungslogik |
+| O06 | DP-O06: aktive Woche, Slots, Gesamtzeit, Kategorie-/Konfliktregeln als Vorschlag | Pflichtmerkmale, genaue Fachregeln und Datenmodell |
+| O08 | DP-O08: 20 Qualitätsanforderungen und zukünftige Kriterien | Voller Qualitätsumfang, Referenzumgebung und Leistungsgrenzwerte |
+| O14 | DP-O14: Nulltreffer/Fehler/Unbekanntes unterscheidbar, Klärung separat | Vollständige Zustands-/Prioritätslogik und UX-Ausgestaltung |
+
+O03/O04/O07/O09/O10/O11/O12/O13 sind dadurch ebenfalls nicht entschieden. Austauschformat, lokale Speicherung, Technik, Lizenz, Hosting oder Monetarisierung wurden nicht ausgewählt. Eigene Empfehlungen R07–R11 sind keine Beschlüsse.
