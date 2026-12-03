@@ -4,8 +4,8 @@
 
 Freizeitplaner ist ein Web-Anwendungsprojekt für persönliche Freizeitgestaltung, Interessenfindung und flexible Tages- und Wochenplanung. Aus passenden Ideen sollen konkrete, im eigenen Alltag umsetzbare Aktivitäten werden.
 
-**Status: Konzeptionsphase · P01 – Projektinitiierung · Arbeitsauftrag 001.**
-Es gibt noch keine Anwendung, Installation oder veröffentlichte Produktversion. Die folgenden Möglichkeiten beschreiben die Produktvision, keine bereits verfügbaren Funktionen. Die fachliche Abnahme der Initiierung steht aus.
+**Status: Konzeptionsphase · P02 – Marktanalyse und Zielgruppen · Arbeitsauftrag 002 zur Prüfung.**
+Es gibt noch keine Anwendung, Installation oder veröffentlichte Produktversion. Die folgenden Möglichkeiten beschreiben die Produktvision, keine bereits verfügbaren Funktionen. P01/M01 wurden mit Arbeitsauftrag 002 fachlich angenommen; PR #2 ist kontrolliert gemergt. Die Recherche aus P02 wartet auf fachliche Prüfung.
 
 ## Die Idee
 
@@ -35,6 +35,14 @@ Technologie, MVP-Umfang, Lizenz, Monetarisierung und Veröffentlichung sind offe
 | [Offene Entscheidungen](docs/decisions/open-decisions.md) | Noch zu klärende Fragen |
 | [Beitragsworkflow](CONTRIBUTING.md) | Issue, Branch, Prüfung und Pull Request |
 | [Bericht 001](docs/reports/001-initiation.md) | Ausgangszustand und Umsetzung der Initiierung |
+
+## Marktanalyse und Forschungsstand
+
+Die [Marktübersicht](docs/02-research/market-overview.md) und [Vergleichsmatrix](docs/02-research/feature-matrix.md) untersuchen 16 veröffentlichte Produkte. Vorhandene Kontextfilter, Hobbyprofile und flexible Planer zeigen deutliche Überschneidungen; eine Marktlücke oder Nachfrage nach ihrer Kombination ist nicht nachgewiesen.
+
+[Methodik](docs/02-research/research-methodology.md) · [Wettbewerber](docs/02-research/competitor-analysis.md) · [Problemprüfung](docs/02-research/problem-validation.md) · [Zielgruppenhypothesen](docs/02-research/target-group-hypotheses.md) · [Positionierungen](docs/02-research/product-positioning.md) · [SWOT](docs/02-research/swot-analysis.md) · [Quellen](docs/02-research/sources.md) · [Bericht 002](docs/reports/002-market-research.md).
+
+Positionierung, Zielgruppenpriorität und MVP bleiben offen. Historische Initiierungsunterlagen beschreiben ihren damaligen Stand; der [Bericht 001](docs/reports/001-initiation.md) bleibt unverändert.
 
 ## Mitarbeit
 

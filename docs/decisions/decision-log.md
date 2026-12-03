@@ -1,6 +1,6 @@
 # Entscheidungsprotokoll
 
-Stand: 2026-12-03. Quelle für D001–D008: ausdrückliche Vorgaben des Projektinhabers in Arbeitsauftrag 001. Ihre Dokumentation ist keine zusätzliche Genehmigung der Ausarbeitung oder des Produkts.
+Stand: 2026-12-03. Quelle für D001–D008: ausdrückliche Vorgaben des Projektinhabers in Arbeitsauftrag 001; D009/D010: Arbeitsauftrag 002. Ihre Dokumentation ist keine zusätzliche Genehmigung der Ausarbeitung oder des Produkts.
 
 ## Status und Fortschreibung
 
@@ -34,4 +34,18 @@ Neue verbindliche bzw. ausdrücklich freigegebene Entscheidungen erhalten die n�
 
 ## Später ausdrücklich freigegebene Entscheidungen
 
-Noch keine. INIT-001 befindet sich zur Prüfung; eine fachliche Annahme wurde nicht vorweggenommen.
+| ID | Datum | Gegenstand | Status | Begründung | Auswirkungen | Entscheidungsträger |
+| --- | --- | --- | --- | --- | --- | --- |
+| D009 | 2026-12-03 | INIT-001 fachlich annehmen und PR #2 kontrolliert regulär mergen | Ausdrücklich freigegeben durch Arbeitsauftrag 002; durchgeführt | Projektinhaber akzeptiert geprüften Head a2c74d872974fddc6597c0855b0e730be71485ac | Merge dc2f609239bc576c60a7d5ee98d33421c801d61c; P01/M01 abgeschlossen; Issue #1 geschlossen; O01–O14 bleiben offen. Merge-Methode gilt nur für diesen Vorgang. | huckrima |
+| D010 | 2026-12-03 | RES-001/P02 quellenbasiert untersuchen und zur Prüfung vorlegen | Verbindliche Vorgabe aus Arbeitsauftrag 002 | Bestehende Lösungen und Produktannahmen kritisch prüfen | Branch docs/002-market-research; keine Anwendung oder Sachentscheidungen zu Technologie/Lizenz/Hosting; neuer PR bleibt ungemergt; 003 startet nicht automatisch | huckrima |
+
+## Weitere Empfehlungen aus RES-001 – nicht freigegeben
+
+| ID | Datum | Gegenstand | Status | Begründung | Auswirkungen bei Freigabe | Entscheidungsträger |
+| --- | --- | --- | --- | --- | --- | --- |
+| R03 | 2026-12-03 | POS04 als Einstieg und POS05 als Erweiterungsrichtung prüfen | Vorläufige Empfehlung | Eng begrenzbare Kontextwahl; Kombination und Mehrwert noch unvalidiert | O02/O05 vorbereiten, kein MVP- oder Positionierungsbeschluss | Vorschlag Work / KI-Unterstützung; Entscheidung ausstehend durch huckrima |
+| R04 | 2026-12-03 | Konkrete Nutzungssituationen gegen vorhandene einfache Ersatzlösungen prüfen | Vorläufige Empfehlung | Produktbeschreibungen validieren keine Nachfrage | O01 mit Nutzungsevidenz vorbereiten; keine endgültige Zielgruppenpriorisierung | Vorschlag Work / KI-Unterstützung; Entscheidung ausstehend durch huckrima |
+| R05 | 2026-12-03 | Pflegebedarf und Nutzerwert vor Monetarisierungsmodell klären | Vorläufige Empfehlung | Unterschiedliche Marktmodelle belegen keine Zahlungsbereitschaft | O10 bleibt offen; keine Werbung, Tracking- oder Bezahlfunktion beauftragt | Vorschlag Work / KI-Unterstützung; Entscheidung ausstehend durch huckrima |
+| R06 | 2026-12-03 | Arbeitsauftrag 003 auf Nutzungssituationen und Anforderungs-/MVP-Abgrenzung ausrichten | Vorläufige Empfehlung | Offene Forschungsfragen müssen vor Entwicklung sichtbar bleiben | Gesonderte Freigabe nötig; P03 nicht automatisch begonnen | Vorschlag Work / KI-Unterstützung; Entscheidung ausstehend durch huckrima |
+
+R02 wurde durch den ausdrücklichen Auftrag 002 aufgegriffen; dieser historische Empfehlungseintrag bleibt unverändert nachvollziehbar. Ausarbeitung und neue Empfehlungen aus RES-001 sind noch nicht fachlich angenommen. Nachweise: [Bericht 002](../reports/002-market-research.md), [Positionierungsoptionen](../02-research/product-positioning.md).
