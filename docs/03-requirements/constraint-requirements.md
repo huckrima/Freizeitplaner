@@ -1,8 +1,8 @@
 # Harte Bedingungen, Präferenzen und unbekannte Angaben
 
-Stand: 2026-12-03 · REQ-001 · Übergang P02 → P03 · **Entwurf zur fachlichen Prüfung, keine Implementierungsfreigabe.**
+Stand: 2026-12-03 · REQ-001 nach Auftrag 004: fachliche Anforderungsbasis angenommen, MVP C (37 FR / 18 NFR) freigegeben. Neue P04-Detailregeln bleiben zur Prüfung; keine Implementierungsfreigabe.
 
-Dieses Dokument ist ein erster **fachlicher Anforderungsvorschlag** zu O05/O06/O14, keine vollständige Regel-/Bewertungslogik, kein Datenmodell und keine Implementierung. Zugehörige Anforderungen: [FR-014](functional-requirements.md#fr-014), [FR-015](functional-requirements.md#fr-015), [FR-016](functional-requirements.md#fr-016), [FR-023](functional-requirements.md#fr-023), [FR-024](functional-requirements.md#fr-024), [FR-025](functional-requirements.md#fr-025), [FR-026](functional-requirements.md#fr-026), [FR-033](functional-requirements.md#fr-033), [FR-034](functional-requirements.md#fr-034), [FR-035](functional-requirements.md#fr-035), [FR-038](functional-requirements.md#fr-038), [FR-039](functional-requirements.md#fr-039).
+Dieses Dokument beschreibt die mit Auftrag 004 angenommenen fachlichen Grundsätze zu O05/O06/O14. Neu ausgearbeitete Detailregeln stehen im P04-Paket zur Prüfung; dies ist keine Implementierung oder automatische Annahme der vollständigen Regel-/Bewertungslogik. Zugehörige Anforderungen: [FR-014](functional-requirements.md#fr-014), [FR-015](functional-requirements.md#fr-015), [FR-016](functional-requirements.md#fr-016), [FR-023](functional-requirements.md#fr-023), [FR-024](functional-requirements.md#fr-024), [FR-025](functional-requirements.md#fr-025), [FR-026](functional-requirements.md#fr-026), [FR-033](functional-requirements.md#fr-033), [FR-034](functional-requirements.md#fr-034), [FR-035](functional-requirements.md#fr-035), [FR-038](functional-requirements.md#fr-038), [FR-039](functional-requirements.md#fr-039).
 
 ## Drei Zustände statt stiller Annahmen
 

@@ -1,6 +1,8 @@
 # Entscheidungsprotokoll
 
-Stand: 2026-12-03. Quelle für D001–D008: ausdrückliche Vorgaben des Projektinhabers in Arbeitsauftrag 001; D009/D010: Arbeitsauftrag 002; D011/D012: Arbeitsauftrag 003. Ihre Dokumentation ist keine zusätzliche Genehmigung der Ausarbeitung oder des Produkts.
+Stand: 2026-12-03. Quelle für D001–D008: ausdrückliche Vorgaben des Projektinhabers in Arbeitsauftrag 001; D009/D010: Arbeitsauftrag 002; D011/D012: Arbeitsauftrag 003; D013–D021: Arbeitsauftrag 004. Ihre Dokumentation ist keine zusätzliche Genehmigung der Ausarbeitung oder des Produkts.
+
+**Aktueller Entscheidungsstand:** O01/O02 sind durch D014/D015 entschieden; O05/O06/O08/O14 durch D016–D019 teilweise entschieden. Ältere R-Einträge und damalige Offenstände bleiben als Historie lesbar; maßgeblich sind die unten dokumentierten späteren Beschlüsse. Neue CON-001-Detailregeln sind R12 und nicht automatisch angenommen.
 
 ## Status und Fortschreibung
 
@@ -68,3 +70,26 @@ R02 wurde durch den ausdrücklichen Auftrag 002 aufgegriffen; dieser historische
 | R11 | 2026-12-03 | Nächsten Auftrag nach Sachentscheidungen auf P04-Fachkonzeption begrenzen | Vorläufige Empfehlung | Pflichtmerkmale, Zeit-/Kontext-/Konfliktregeln und Datenübergabe müssen fachlich klar sein | Gegebenenfalls zuerst offene Vorlagen entscheiden; kein automatischer Auftrag 004, keine Implementierung | Vorschlag Work / KI-Unterstützung; huckrima entscheidet |
 
 R06 wurde durch Auftrag 003 aufgegriffen; historische Empfehlungen bleiben nachvollziehbar. Neue Unterlagen: [Entscheidungsvorlagen](../03-requirements/decision-proposals.md), [MVP-Optionen](../03-requirements/mvp-options.md), [Bericht 003](../reports/003-product-requirements.md). Alle O01–O14 bleiben offen, sofern keine spätere ausdrückliche Sachentscheidung dokumentiert wird.
+
+## Fortschreibung und ausdrückliche Produktbeschlüsse aus Auftrag 004
+
+| ID | Datum | Gegenstand | Status | Begründung | Auswirkungen | Entscheidungsträger |
+| --- | --- | --- | --- | --- | --- | --- |
+| D013 | 2026-12-03 | REQ-001 einschließlich bekannter Nacharbeit annehmen; PR #6 regulär mergen | Ausdrücklich freigegeben; Merge durchgeführt | Auftrag 004 akzeptiert geprüften Head e712311f18abb3408c30c3ebe3e8085ba09c7d2d auf erwarteter Basis 2e8f9f25bdacd370c39ec6c738a4122b5f60a9c5 | Merge 24d73969a4d2fafea43cc08296b3227d4ba5e228; Dateibaum geprüft; Issue #5 geschlossen. Berichte 001–003 bleiben historische Nachweise; Korrektur erst auf Branch 004. | huckrima, Auftrag 004 |
+| D014 | 2026-12-03 | O01: situationsbezogene Zielgruppen und POS04 plus POS05 | Vollständig entschieden für die konzeptionelle Produktpositionierung | Primär spontane Freizeit ohne Ideen und flexible Tages-/Wochenplanung; Voraussetzungen sind Kontext | Z01/Z06 primär, Z02/Z04/Z05 sekundär, Z03 übergreifender Budget-/Voraussetzungskontext. Interessenfindung langfristig zentral; keine empirische Marktvalidierung. | huckrima, Auftrag 004 |
+| D015 | 2026-12-03 | O02: begrenzte Variante C als angestrebten MVP freigeben | Vollständig entschieden für den fachlichen MVP-Umfang | 37 funktionale und 18 nichtfunktionale Must-haves des geprüften REQ-001-Stands bilden den verbindlichen Kern | FR-005 bleibt B/C-Must und wird R2 zugeordnet. A/B vorbereitende Stufen; Should/Could nicht automatisch enthalten; Erweiterung nur ausdrücklich. Keine Implementierungsfreigabe. | huckrima, Auftrag 004 |
+| D016 | 2026-12-03 | O05: harte und weiche Vorgaben sowie unbekannte Voraussetzungen trennen | Teilweise entschieden | Harte Bedingungen dürfen nicht durch positive Bewertungen überstimmt werden | Grundprinzipien gelten; keine komplexe Lernlogik/KI im MVP. Konkrete Auswahl-/Scope-/Zufallsdetails BR-001–019 bleiben Vorschlag R12. | huckrima, Auftrag 004 |
+| D017 | 2026-12-03 | O06: fachliche Systemgrundlage | Teilweise entschieden | Konkrete Aktivitätsmerkmale, persönliche Voraussetzungen, aktive Woche, Tageszeitslots und überprüfbare manuelle Änderungen annehmen | Fachmodell in CON-001 ausarbeiten; genaue Taxonomie, Zeit-/Slot-/Versionsregeln und übrige neue Details erst prüfen/freigeben. | huckrima, Auftrag 004 |
+| D018 | 2026-12-03 | O08: 20 NFR als Qualitätsgrundlage, 18 Must im MVP | Teilweise entschieden | Überprüfbare Qualität ist Bestandteil des Produkts | NFR-013/014 nicht automatisch Must. Messgrößen, Referenzgeräte/-browser, Performancegrenzen und vollständige Barrierefreiheits-Prüfstrategie bleiben offen; keine Norm- oder Leistungszusage. | huckrima, Auftrag 004 |
+| D019 | 2026-12-03 | O14: Ergebniszustände, Nulltreffer und Unknown | Teilweise entschieden | Passend, nicht passend, noch zu klären und ungültige/widersprüchliche Eingaben unterscheiden | Ungeklärtes nicht in sicher passende Zufallsmenge; Gründe und ausdrücklich wählbare Änderungen bei Nulltreffern; keine stille Lockerung. Detaillierte Prioritäts-/Zustandsregeln bleiben zur Prüfung. | huckrima, Auftrag 004 |
+| D020 | 2026-12-03 | CON-001 als technologieunabhängige Fachkonzeption beauftragen und FR-005 korrigieren | Verbindlicher Arbeitsrahmen | REQ-001 konsistent fortschreiben und überprüfbare Fachregeln entwickeln | Branch docs/004-functional-concept, Issue #7; mindestens 30 synthetische Aktivitäten und 40 fachliche Fälle. Neuer PR bleibt offen; kein App-Code, keine Technik-/Lizenzwahl, keine Kostenanlage, kein automatischer Auftrag 005. | huckrima, Auftrag 004 |
+| D021 | 2026-12-03 | M02 und M03 im durch Auftrag 004 erfüllten fachlichen Umfang annehmen | Fachlich angenommen mit sichtbaren Restfragen | Recherchegrundlage, Positionierung/Zielgruppenpriorität sowie Anforderungsbasis und begrenzter MVP sind ausdrücklich akzeptiert | M02 konzeptionell angenommen, keine Marktvalidierung. M03 fachliche Anforderungs-/Scope-Basis samt zukünftigen Kriterien angenommen; offene Qualitätsmessgrößen bleiben O08. M04 und spätere Implementierung nicht freigegeben. | huckrima, Auftrag 004 |
+
+## Empfehlungen aus CON-001 – zur Prüfung
+
+| ID | Datum | Gegenstand | Status | Begründung | Auswirkungen bei Freigabe | Entscheidungsträger |
+| --- | --- | --- | --- | --- | --- | --- |
+| R12 | 2026-12-03 | Fachmodell ENT-001–017, BR-001–026, Taxonomie, Plan-/Datenübergänge und CQ-Vorschläge dieses Pakets | Vorläufige Empfehlung, nicht freigegeben | Eindeutige Gegenproben und Regeln ohne Scope-Erweiterung ermöglichen | Grundlage für UX und spätere Architektur; CQ-001–010 ausdrücklich entscheiden, betroffene Fälle fortschreiben | Vorschlag Work / KI-Unterstützung; huckrima entscheidet |
+| R13 | 2026-12-03 | Nach fachlicher Annahme P05 UX/UI mit Wireframes und interaktivem Prototyp gesondert beauftragen | Vorläufige Empfehlung, kein Start | Kernpfade, geschützte Zeit, Unknown und Konflikte bedienbar machen | Keine automatische Fortsetzung, keine Implementierungsfreigabe; offene Qualitätsfragen sichtbar halten | Vorschlag Work / KI-Unterstützung; huckrima entscheidet |
+
+R07/R08 wurden durch D014/D015 aufgegriffen, R09/R10 teilweise durch D016–D019. R11 wurde als Auftrag 004 erteilt. Historische Formulierungen „offen/nicht freigegeben“ oberhalb beziehen sich auf ihren damaligen Stand; neue Detailvorschläge sind weiterhin nicht freigegeben. Nachweise: [Bericht 004](../reports/004-functional-concept.md), [CQ-Register](../04-concept/open-concept-questions.md).

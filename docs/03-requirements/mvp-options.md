@@ -1,14 +1,14 @@
 # MVP-Varianten und Empfehlung
 
-Stand: 2026-12-03 · REQ-001 · Übergang P02 → P03 · **Entwurf zur fachlichen Prüfung, keine Implementierungsfreigabe.**
+Stand: 2026-12-03 · REQ-001 nach Auftrag 004: fachliche Anforderungsbasis angenommen, MVP C (37 FR / 18 NFR) freigegeben. Neue P04-Detailregeln bleiben zur Prüfung; keine Implementierungsfreigabe.
 
-Die drei Varianten sind vergleichbare Umfangsvorschläge, keine drei beauftragten Produkte. A ist bewusst eine Minimalreferenz und nicht die langfristige Produktdefinition. B ergänzt persönliche Angaben; C verbindet POS04 und POS05. Interessen entdecken bleibt langfristig ein zentraler Pfad, auch wenn fortgeschrittene Profil- und Erfahrungsfunktionen später kommen.
+Die drei Varianten bleiben als Vergleich dokumentiert; Auftrag 004 hat C als Ziel-MVP gewählt und A/B zu vorbereitenden internen Entwicklungsstufen erklärt. A ist bewusst eine Minimalreferenz und nicht die langfristige Produktdefinition. B ergänzt persönliche Angaben; C verbindet POS04 und POS05. Interessen entdecken bleibt langfristig ein zentraler Pfad, auch wenn fortgeschrittene Profil- und Erfahrungsfunktionen später kommen.
 
 ## Drei klar abgegrenzte Varianten
 
 | Kriterium | A – Minimaler Aktivitätengenerator | B – Personalisierte Auswahl | C – Begrenzter integrierter Freizeitplaner |
 | --- | --- | --- | --- |
-| Umfang | Pool, Kategorien, Details, manuelle Grundbedingungen, passende Liste und optionaler Zufall | A plus Basisinteressen, eigene Ideen/Voraussetzungen, Ausschlüsse und persönliche Datenkontrolle | B plus einfache aktive Woche/Tagesansicht, Slots, manuelle Übernahme und direkte Planung, Austausch/Entfernen und bewusst freie Zeit |
+| Umfang | Pool, Kategorien, Details, manuelle Grundbedingungen, passende Liste und optionaler Zufall | A plus Basisinteressen, eigene Ideen/Voraussetzungen, Favoriten, Ausschlüsse und persönliche Datenkontrolle | B plus einfache aktive Woche/Tagesansicht, Slots, manuelle Übernahme und direkte Planung, Austausch/Entfernen und bewusst freie Zeit |
 | Nutzwert | Schnelle konkrete Idee | Eigene Situation und Inhalte wiederverwenden | Wahl und Wochenstruktur verbinden, ohne jeden Tag voll zu planen |
 | Einstiegshürde | Aktive Bedingungen verstehen; kein Profil | Freiwillige persönliche Angaben und Pflege | Zweiter optionaler Planpfad; Auswahl darf ohne Plan nutzbar bleiben |
 | Szenarioabdeckung | Vor allem spontane Wahl, harte Grenzen und Unbekanntes | Zusätzlich eigene Ideen/Daten; noch keine Slotplanung | 13 Szenarien vollständig im vorgeschlagenen Kern, sechs teilweise, zwei bewusst später |
@@ -23,11 +23,11 @@ Die drei Varianten sind vergleichbare Umfangsvorschläge, keine drei beauftragte
 
 Die Anforderungszahl ist keine Aufwandsschätzung und keine Zahl unabhängiger Bildschirmfunktionen: viele IDs beschreiben fachliche Grenzen/Fehlerfälle desselben Auswahl- oder Planablaufs. Kein Summenscore, keine Stunden, Termine oder behaupteten Betriebspreise.
 
-## Verbindlicher Umfang? Noch nicht: Empfehlung R08
+## Fachlich freigegebener Umfang durch Auftrag 004
 
-**Variante C in stark begrenzter Form zur Freigabe empfehlen.** Sie bewahrt den eigenständigen Planungsnutzen und die Verbindung POS04/POS05. A/B können vorbereitende Inkremente sein, sollen aber nicht unbemerkt das langfristige Ziel ersetzen. Die finale Auswahl und Freigabe liegen bei huckrima (O02); auch dieser Must-have-Satz ist ein Entwurf.
+**Variante C ist in der begrenzten Form mit Auftrag 004 als angestrebter MVP angenommen.** Sie bewahrt den eigenständigen Planungsnutzen und die Verbindung POS04/POS05. A/B können vorbereitende Inkremente sein, sollen aber nicht unbemerkt das langfristige Ziel ersetzen. huckrima hat C mit Auftrag 004 ausdrücklich gewählt (D015/O02). Diese fachliche Scope-Freigabe ist keine Freigabe der Implementierung oder der neu ausgearbeiteten Detailregeln.
 
-Der feste vorgeschlagene C-Kern besteht ausschließlich aus den 37 FR und 18 NFR mit C=Must have im Backlog. Should/Could sind Erweiterungskandidaten, nicht automatisch mitgeliefert. Der Scope lässt sich über alle IDs im [Backlog](product-backlog.md) und deren [Akzeptanzkriterien](acceptance-criteria.md) exakt prüfen.
+Der festgelegte C-Kern besteht ausschließlich aus den 37 FR und 18 NFR mit C=Must have im Backlog. Should/Could sind Erweiterungskandidaten, nicht automatisch mitgeliefert. Der Scope lässt sich über alle IDs im [Backlog](product-backlog.md) und deren [Akzeptanzkriterien](acceptance-criteria.md) exakt prüfen.
 
 ### Begrenzung des C-Kerns
 
@@ -48,28 +48,28 @@ Voll = der definierte synthetische Ablauf ist durch Kernanforderungen konzeption
 
 | Szenario | A | B | C | Eingrenzung |
 | --- | --- | --- | --- | --- |
-| [SZ01](use-cases.md#sz01) | Voll | Voll | Voll | Definierter Kernablauf; Freigabe und Implementierung ausstehend. |
-| [SZ02](use-cases.md#sz02) | Voll | Voll | Voll | Definierter Kernablauf; Freigabe und Implementierung ausstehend. |
-| [SZ03](use-cases.md#sz03) | Voll | Voll | Voll | Definierter Kernablauf; Freigabe und Implementierung ausstehend. |
+| [SZ01](use-cases.md#sz01) | Voll | Voll | Voll | Fachlicher C-Kern angenommen; neue Detailregeln und Implementierung ausstehend. |
+| [SZ02](use-cases.md#sz02) | Voll | Voll | Voll | Fachlicher C-Kern angenommen; neue Detailregeln und Implementierung ausstehend. |
+| [SZ03](use-cases.md#sz03) | Voll | Voll | Voll | Fachlicher C-Kern angenommen; neue Detailregeln und Implementierung ausstehend. |
 | [SZ04](use-cases.md#sz04) | Teil | Teil | Teil | Kern: manuell innen wählen; keine vollständige Wetterprüfung. |
-| [SZ05](use-cases.md#sz05) | Nicht im Kern | Nicht im Kern | Voll | Definierter Kernablauf; Freigabe und Implementierung ausstehend. |
-| [SZ06](use-cases.md#sz06) | Nicht im Kern | Nicht im Kern | Voll | Definierter Kernablauf; Freigabe und Implementierung ausstehend. |
+| [SZ05](use-cases.md#sz05) | Nicht im Kern | Nicht im Kern | Voll | Fachlicher C-Kern angenommen; neue Detailregeln und Implementierung ausstehend. |
+| [SZ06](use-cases.md#sz06) | Nicht im Kern | Nicht im Kern | Voll | Fachlicher C-Kern angenommen; neue Detailregeln und Implementierung ausstehend. |
 | [SZ07](use-cases.md#sz07) | Teil | Teil | Voll | A/B: nur momentane manuelle Auswahl; C: explizite Tagesdeaktivierung. |
-| [SZ08](use-cases.md#sz08) | Nicht im Kern | Voll | Voll | Definierter Kernablauf; Freigabe und Implementierung ausstehend. |
+| [SZ08](use-cases.md#sz08) | Nicht im Kern | Voll | Voll | Fachlicher C-Kern angenommen; neue Detailregeln und Implementierung ausstehend. |
 | [SZ09](use-cases.md#sz09) | Teil | Teil | Teil | Basiskategorien/Interessen helfen, gezielte Neugierlogik bleibt Zusatz. |
-| [SZ10](use-cases.md#sz10) | Voll | Voll | Voll | Definierter Kernablauf; Freigabe und Implementierung ausstehend. |
+| [SZ10](use-cases.md#sz10) | Voll | Voll | Voll | Fachlicher C-Kern angenommen; neue Detailregeln und Implementierung ausstehend. |
 | [SZ11](use-cases.md#sz11) | Teil | Teil | Teil | Details manuell beurteilen; Energieauswahl ist Zusatz. |
 | [SZ12](use-cases.md#sz12) | Teil | Teil | Voll | A/B prüfen Dauer, besitzen aber keine Slots. |
-| [SZ13](use-cases.md#sz13) | Nicht im Kern | Nicht im Kern | Voll | Definierter Kernablauf; Freigabe und Implementierung ausstehend. |
-| [SZ14](use-cases.md#sz14) | Voll | Voll | Voll | Definierter Kernablauf; Freigabe und Implementierung ausstehend. |
-| [SZ15](use-cases.md#sz15) | Nicht im Kern | Nicht im Kern | Voll | Definierter Kernablauf; Freigabe und Implementierung ausstehend. |
+| [SZ13](use-cases.md#sz13) | Nicht im Kern | Nicht im Kern | Voll | Fachlicher C-Kern angenommen; neue Detailregeln und Implementierung ausstehend. |
+| [SZ14](use-cases.md#sz14) | Voll | Voll | Voll | Fachlicher C-Kern angenommen; neue Detailregeln und Implementierung ausstehend. |
+| [SZ15](use-cases.md#sz15) | Nicht im Kern | Nicht im Kern | Voll | Fachlicher C-Kern angenommen; neue Detailregeln und Implementierung ausstehend. |
 | [SZ16](use-cases.md#sz16) | Teil | Teil | Teil | Zuhause wählen/Unbekanntes klären; erweiterte Mobilität/Distanz später. |
-| [SZ17](use-cases.md#sz17) | Nicht im Kern | Voll | Voll | Definierter Kernablauf; Freigabe und Implementierung ausstehend. |
+| [SZ17](use-cases.md#sz17) | Nicht im Kern | Voll | Voll | Fachlicher C-Kern angenommen; neue Detailregeln und Implementierung ausstehend. |
 | [SZ18](use-cases.md#sz18) | Nicht im Kern | Nicht im Kern | Nicht im Kern | Serien bewusst vertagt; C kann Einzeltermine manuell setzen. |
 | [SZ19](use-cases.md#sz19) | Nicht im Kern | Teil | Teil | B/C nur Basisinteresse; Erwartungs-/Erfahrungsprofil später. |
 | [SZ20](use-cases.md#sz20) | Nicht im Kern | Nicht im Kern | Nicht im Kern | Erweiterter Kontext vertagt; unbekannte Voraussetzungen nicht als erfüllt ausgeben. |
-| [SZ21](use-cases.md#sz21) | Teil | Teil | Teil | Basisänderungen teilweise; Favoriten, eigene Kategorien und Standards später. |
+| [SZ21](use-cases.md#sz21) | Teil | Teil | Teil | Basisänderungen und Favoriten in R2; eigene Kategorien und Standardfilter später. |
 
-## Noch zu entscheiden
+## Verbleibende Konkretisierung
 
-O01 Zielgruppenpriorität, O02 Umfang, O05/O06/O14 fachliche Regeln und O08 Qualitätsmaßstab sind vor den betroffenen Umsetzungsschritten zu klären. Wie viele echte Ideen in die erste Bibliothek gehören und wie gut die Auswahl funktioniert, ist offen. Entscheidungsvorlage: [DP-O02](decision-proposals.md#dp-o02). Kein Framework, Hosting, Datenschema oder Lizenzmodell wird hier ausgewählt.
+O01 Zielgruppen/Positionierung und O02 Umfang sind durch Auftrag 004 entschieden. O05/O06/O08/O14 sind in ihren Grundsätzen teilweise entschieden; neue Fachregeln, Messgrößen und Prüfstrategie bleiben vor Umsetzung zu konkretisieren. Wie viele echte Ideen in die erste Bibliothek gehören und wie gut die Auswahl funktioniert, ist offen. Entscheidungsvorlage: [DP-O02](decision-proposals.md#dp-o02). Kein Framework, Hosting, Datenschema oder Lizenzmodell wird hier ausgewählt.
