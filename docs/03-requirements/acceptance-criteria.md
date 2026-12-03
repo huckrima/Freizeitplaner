@@ -1,14 +1,14 @@
 # Akzeptanzkriterien
 
-Stand: 2026-12-03 · REQ-001 · Übergang P02 → P03 · **Entwurf zur fachlichen Prüfung, keine Implementierungsfreigabe.**
+Stand: 2026-12-03 · REQ-001 nach Auftrag 004: fachliche Anforderungsbasis angenommen, MVP C (37 FR / 18 NFR) freigegeben. Neue P04-Detailregeln bleiben zur Prüfung; keine Implementierungsfreigabe.
 
 Die folgenden 79 Kriterien sind **zukünftige Prüfgrundlagen, keine bestandenen Softwaretests**. Für alle 59 FR und 20 NFR ist ein Given-When-Then-Fall vorgesehen; damit sind auch alle vorgeschlagenen MVP-Kernanforderungen abgedeckt. Bei Anforderungen mit mehreren Aktionen müssen sämtliche genannten Zweige und Gegenproben später geprüft werden, nicht nur ein erfolgreicher Durchlauf.
 
-Ein Kriterium wird erst mit einem freigegebenen Scope und einer vorhandenen Umsetzung ausführbar. Datenformat, Regelprioritäten und offene Qualitätsgrenzen sind vor betroffenen Abnahmen festzulegen. NFR-014 ist bis zur Entscheidung über Messgrenze und Referenzumgebung ausdrücklich offen. Alle verwendeten Daten sind synthetisch; keine realen Preise, Gerätebestände oder Öffnungszeiten werden unterstellt.
+Der C-Scope ist mit Auftrag 004 fachlich freigegeben; ausführbare Softwaretests setzen weiterhin eine vorhandene und beauftragte Umsetzung voraus. Datenformat, Regelprioritäten und offene Qualitätsgrenzen sind vor betroffenen Abnahmen festzulegen. NFR-014 ist bis zur Entscheidung über Messgrenze und Referenzumgebung ausdrücklich offen. Alle verwendeten Daten sind synthetisch; keine realen Preise, Gerätebestände oder Öffnungszeiten werden unterstellt.
 
 ## AC-FR-001
 
-Anforderung: [FR-001](functional-requirements.md#fr-001) – Vorgegebener Aktivitätenpool. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-001](functional-requirements.md#fr-001) – Vorgegebener Aktivitätenpool. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein gekennzeichneter synthetischer Beispielpool vorliegt.
 - **When:** der Pool geöffnet wird.
@@ -17,7 +17,7 @@ Anforderung: [FR-001](functional-requirements.md#fr-001) – Vorgegebener Aktivi
 
 ## AC-FR-002
 
-Anforderung: [FR-002](functional-requirements.md#fr-002) – Kategorien und Mehrfachzuordnung. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-002](functional-requirements.md#fr-002) – Kategorien und Mehrfachzuordnung. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Idee zwei Kategorien angehört.
 - **When:** nach einer davon gefiltert wird.
@@ -26,7 +26,7 @@ Anforderung: [FR-002](functional-requirements.md#fr-002) – Kategorien und Mehr
 
 ## AC-FR-003
 
-Anforderung: [FR-003](functional-requirements.md#fr-003) – Suche und Kategorienfilter. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-003](functional-requirements.md#fr-003) – Suche und Kategorienfilter. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Titel und Kategorie einer Idee bekannt sind.
 - **When:** Text und Kategorie gesucht werden.
@@ -35,7 +35,7 @@ Anforderung: [FR-003](functional-requirements.md#fr-003) – Suche und Kategorie
 
 ## AC-FR-004
 
-Anforderung: [FR-004](functional-requirements.md#fr-004) – Eigene Aktivitäten erstellen, bearbeiten und löschen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-004](functional-requirements.md#fr-004) – Eigene Aktivitäten erstellen, bearbeiten und löschen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine eigene Idee und ein damit verknüpfter Planeintrag vorliegen.
 - **When:** die Idee geändert oder gelöscht wird.
@@ -45,7 +45,7 @@ Anforderung: [FR-004](functional-requirements.md#fr-004) – Eigene Aktivitäten
 
 ## AC-FR-005
 
-Anforderung: [FR-005](functional-requirements.md#fr-005) – Favoriten. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-005](functional-requirements.md#fr-005) – Favoriten. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Idee nicht favorisiert ist.
 - **When:** Favorit gesetzt und danach entfernt wird.
@@ -54,7 +54,7 @@ Anforderung: [FR-005](functional-requirements.md#fr-005) – Favoriten. Status: 
 
 ## AC-FR-006
 
-Anforderung: [FR-006](functional-requirements.md#fr-006) – Aktivitäten ausschließen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-006](functional-requirements.md#fr-006) – Aktivitäten ausschließen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Idee ausgeschlossen ist.
 - **When:** Liste oder Zufallswahl erzeugt wird.
@@ -63,7 +63,7 @@ Anforderung: [FR-006](functional-requirements.md#fr-006) – Aktivitäten aussch
 
 ## AC-FR-007
 
-Anforderung: [FR-007](functional-requirements.md#fr-007) – Aktivitätsdetails und Voraussetzungen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-007](functional-requirements.md#fr-007) – Aktivitätsdetails und Voraussetzungen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Dauer bekannt, Material oder Kosten jedoch unbekannt sind.
 - **When:** die Detailansicht geöffnet wird.
@@ -72,7 +72,7 @@ Anforderung: [FR-007](functional-requirements.md#fr-007) – Aktivitätsdetails 
 
 ## AC-FR-008
 
-Anforderung: [FR-008](functional-requirements.md#fr-008) – Persönliche Interessen auswählen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-008](functional-requirements.md#fr-008) – Persönliche Interessen auswählen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** kein Interessenprofil ausgefüllt ist.
 - **When:** Entdecken geöffnet oder ein Interesse gewählt wird.
@@ -81,7 +81,7 @@ Anforderung: [FR-008](functional-requirements.md#fr-008) – Persönliche Intere
 
 ## AC-FR-009
 
-Anforderung: [FR-009](functional-requirements.md#fr-009) – Regelmäßige und gelegentliche Interessen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-009](functional-requirements.md#fr-009) – Regelmäßige und gelegentliche Interessen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein Interesse als gelegentlich markiert ist.
 - **When:** die Kennzeichnung geändert wird.
@@ -90,7 +90,7 @@ Anforderung: [FR-009](functional-requirements.md#fr-009) – Regelmäßige und g
 
 ## AC-FR-010
 
-Anforderung: [FR-010](functional-requirements.md#fr-010) – Tätigkeitsfreude, Ergebnis und Wunschvorstellung. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-010](functional-requirements.md#fr-010) – Tätigkeitsfreude, Ergebnis und Wunschvorstellung. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine fiktive Person nur das Ergebnis interessant findet.
 - **When:** sie ihre Orientierung ergänzt oder entfernt.
@@ -99,7 +99,7 @@ Anforderung: [FR-010](functional-requirements.md#fr-010) – Tätigkeitsfreude, 
 
 ## AC-FR-011
 
-Anforderung: [FR-011](functional-requirements.md#fr-011) – Neugier und neue Tätigkeiten. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-011](functional-requirements.md#fr-011) – Neugier und neue Tätigkeiten. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Neugier als weiche Präferenz gesetzt ist.
 - **When:** passende Vorschläge betrachtet werden.
@@ -108,7 +108,7 @@ Anforderung: [FR-011](functional-requirements.md#fr-011) – Neugier und neue T�
 
 ## AC-FR-012
 
-Anforderung: [FR-012](functional-requirements.md#fr-012) – Persönliche Präferenzen ändern. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-012](functional-requirements.md#fr-012) – Persönliche Präferenzen ändern. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein Interesse oder eine Vorliebe geändert wurde.
 - **When:** die nächste Auswahl erfolgt.
@@ -117,7 +117,7 @@ Anforderung: [FR-012](functional-requirements.md#fr-012) – Persönliche Präfe
 
 ## AC-FR-013
 
-Anforderung: [FR-013](functional-requirements.md#fr-013) – Manuellen Kontext festlegen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-013](functional-requirements.md#fr-013) – Manuellen Kontext festlegen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** kein gespeichertes Profil vorliegt.
 - **When:** Zeit/Budget/Umgebung für jetzt gesetzt werden.
@@ -126,7 +126,7 @@ Anforderung: [FR-013](functional-requirements.md#fr-013) – Manuellen Kontext f
 
 ## AC-FR-014
 
-Anforderung: [FR-014](functional-requirements.md#fr-014) – Verfügbare Gesamtzeit. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-014](functional-requirements.md#fr-014) – Verfügbare Gesamtzeit. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** 45 Minuten frei und eine Idee mit 35 Minuten Tätigkeit plus 15 Minuten Nebenzeit bekannt sind.
 - **When:** das Zeitlimit hart angewendet wird.
@@ -135,7 +135,7 @@ Anforderung: [FR-014](functional-requirements.md#fr-014) – Verfügbare Gesamtz
 
 ## AC-FR-015
 
-Anforderung: [FR-015](functional-requirements.md#fr-015) – Budget und erforderliche Gesamtkosten. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-015](functional-requirements.md#fr-015) – Budget und erforderliche Gesamtkosten. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Budget hart 0 Euro beträgt und Gesamtkosten 0, größer 0 oder unbekannt sind.
 - **When:** Vorschläge ermittelt werden.
@@ -144,7 +144,7 @@ Anforderung: [FR-015](functional-requirements.md#fr-015) – Budget und erforder
 
 ## AC-FR-016
 
-Anforderung: [FR-016](functional-requirements.md#fr-016) – Vorhandene Ausrüstung berücksichtigen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-016](functional-requirements.md#fr-016) – Vorhandene Ausrüstung berücksichtigen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Idee Material benötigt, das nicht vorhanden oder unbekannt ist.
 - **When:** nach sicher passenden Ideen gefiltert wird.
@@ -153,7 +153,7 @@ Anforderung: [FR-016](functional-requirements.md#fr-016) – Vorhandene Ausrüst
 
 ## AC-FR-017
 
-Anforderung: [FR-017](functional-requirements.md#fr-017) – Drinnen und draußen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-017](functional-requirements.md#fr-017) – Drinnen und draußen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** drinnen als harte Bedingung gilt.
 - **When:** Ideen ausgewählt werden.
@@ -162,7 +162,7 @@ Anforderung: [FR-017](functional-requirements.md#fr-017) – Drinnen und drauße
 
 ## AC-FR-018
 
-Anforderung: [FR-018](functional-requirements.md#fr-018) – Körperlichen und mentalen Energiebedarf wählen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-018](functional-requirements.md#fr-018) – Körperlichen und mentalen Energiebedarf wählen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** körperlich wenig, mental aber offen gewählt ist.
 - **When:** eine Auswahl angefordert wird.
@@ -171,7 +171,7 @@ Anforderung: [FR-018](functional-requirements.md#fr-018) – Körperlichen und m
 
 ## AC-FR-019
 
-Anforderung: [FR-019](functional-requirements.md#fr-019) – Mobilitätsvoraussetzungen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-019](functional-requirements.md#fr-019) – Mobilitätsvoraussetzungen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** keine Anreise möglich ist oder ein Ort nicht bestätigt erreichbar ist.
 - **When:** Mobilität zwingend geprüft wird.
@@ -180,7 +180,7 @@ Anforderung: [FR-019](functional-requirements.md#fr-019) – Mobilitätsvorausse
 
 ## AC-FR-020
 
-Anforderung: [FR-020](functional-requirements.md#fr-020) – Vorbereitungsbedarf. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-020](functional-requirements.md#fr-020) – Vorbereitungsbedarf. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Idee vorherige Anmeldung oder Vorbereitung verlangt.
 - **When:** spontane Verfügbarkeit hart gewählt ist.
@@ -189,7 +189,7 @@ Anforderung: [FR-020](functional-requirements.md#fr-020) – Vorbereitungsbedarf
 
 ## AC-FR-021
 
-Anforderung: [FR-021](functional-requirements.md#fr-021) – Begleitung. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-021](functional-requirements.md#fr-021) – Begleitung. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** alleine zwingend gewählt ist.
 - **When:** Vorschläge erzeugt werden.
@@ -198,7 +198,7 @@ Anforderung: [FR-021](functional-requirements.md#fr-021) – Begleitung. Status:
 
 ## AC-FR-022
 
-Anforderung: [FR-022](functional-requirements.md#fr-022) – Zufall aus der passenden Menge. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-022](functional-requirements.md#fr-022) – Zufall aus der passenden Menge. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine endliche Menge nach harten Prüfungen passend ist.
 - **When:** Zufall ausgelöst wird.
@@ -207,7 +207,7 @@ Anforderung: [FR-022](functional-requirements.md#fr-022) – Zufall aus der pass
 
 ## AC-FR-023
 
-Anforderung: [FR-023](functional-requirements.md#fr-023) – Unbekannte Voraussetzungen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-023](functional-requirements.md#fr-023) – Unbekannte Voraussetzungen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine aktive zwingende Voraussetzung unbekannt ist.
 - **When:** eine Idee bewertet wird.
@@ -216,7 +216,7 @@ Anforderung: [FR-023](functional-requirements.md#fr-023) – Unbekannte Vorausse
 
 ## AC-FR-024
 
-Anforderung: [FR-024](functional-requirements.md#fr-024) – Nulltreffer und widersprüchliche Angaben. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-024](functional-requirements.md#fr-024) – Nulltreffer und widersprüchliche Angaben. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** kein Kandidat alle harten Bedingungen erfüllt oder Eingaben ungültig sind.
 - **When:** Ermittlung gestartet wird.
@@ -225,7 +225,7 @@ Anforderung: [FR-024](functional-requirements.md#fr-024) – Nulltreffer und wid
 
 ## AC-FR-025
 
-Anforderung: [FR-025](functional-requirements.md#fr-025) – Harte Bedingungen und weiche Präferenzen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-025](functional-requirements.md#fr-025) – Harte Bedingungen und weiche Präferenzen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Budget oder Umgebung als hart markiert ist.
 - **When:** eine Vorliebe geändert oder ein Konflikt angezeigt wird.
@@ -234,7 +234,7 @@ Anforderung: [FR-025](functional-requirements.md#fr-025) – Harte Bedingungen u
 
 ## AC-FR-026
 
-Anforderung: [FR-026](functional-requirements.md#fr-026) – Auswahl verständlich erklären. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-026](functional-requirements.md#fr-026) – Auswahl verständlich erklären. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Idee unter aktuellen Angaben passend ist.
 - **When:** die Erklärung aufgerufen wird.
@@ -243,7 +243,7 @@ Anforderung: [FR-026](functional-requirements.md#fr-026) – Auswahl verständli
 
 ## AC-FR-027
 
-Anforderung: [FR-027](functional-requirements.md#fr-027) – Manuelle passende Auswahl. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-027](functional-requirements.md#fr-027) – Manuelle passende Auswahl. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** mehrere passende Ideen existieren.
 - **When:** Entdecken geöffnet wird.
@@ -252,7 +252,7 @@ Anforderung: [FR-027](functional-requirements.md#fr-027) – Manuelle passende A
 
 ## AC-FR-028
 
-Anforderung: [FR-028](functional-requirements.md#fr-028) – Einfache Tages- und Wochenstruktur. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-028](functional-requirements.md#fr-028) – Einfache Tages- und Wochenstruktur. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** noch kein Wochenplan vorliegt.
 - **When:** eine fiktive Woche angelegt wird.
@@ -261,7 +261,7 @@ Anforderung: [FR-028](functional-requirements.md#fr-028) – Einfache Tages- und
 
 ## AC-FR-029
 
-Anforderung: [FR-029](functional-requirements.md#fr-029) – Individuelle Zeitslots. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-029](functional-requirements.md#fr-029) – Individuelle Zeitslots. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Start und Ende eines Tagesfensters eingegeben werden.
 - **When:** ein Slot gespeichert wird.
@@ -270,7 +270,7 @@ Anforderung: [FR-029](functional-requirements.md#fr-029) – Individuelle Zeitsl
 
 ## AC-FR-030
 
-Anforderung: [FR-030](functional-requirements.md#fr-030) – Freie, belegte und bewusst freie Zeit unterscheiden. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-030](functional-requirements.md#fr-030) – Freie, belegte und bewusst freie Zeit unterscheiden. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein Slot frei, ein anderer belegt und einer bewusst frei ist.
 - **When:** die Tagesansicht geöffnet wird.
@@ -279,7 +279,7 @@ Anforderung: [FR-030](functional-requirements.md#fr-030) – Freie, belegte und 
 
 ## AC-FR-031
 
-Anforderung: [FR-031](functional-requirements.md#fr-031) – Passende Aktivität manuell übernehmen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-031](functional-requirements.md#fr-031) – Passende Aktivität manuell übernehmen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine jetzt passende Idee für einen anderen Tag übernommen werden soll.
 - **When:** die Übernahme bestätigt wird.
@@ -288,7 +288,7 @@ Anforderung: [FR-031](functional-requirements.md#fr-031) – Passende Aktivität
 
 ## AC-FR-032
 
-Anforderung: [FR-032](functional-requirements.md#fr-032) – Planeinträge verschieben, ersetzen und entfernen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-032](functional-requirements.md#fr-032) – Planeinträge verschieben, ersetzen und entfernen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein geplanter Eintrag vorhanden ist.
 - **When:** Verschieben/Ersetzen/Entfernen bestätigt oder abgebrochen wird.
@@ -297,7 +297,7 @@ Anforderung: [FR-032](functional-requirements.md#fr-032) – Planeinträge versc
 
 ## AC-FR-033
 
-Anforderung: [FR-033](functional-requirements.md#fr-033) – Kategorien zeitweise deaktivieren. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-033](functional-requirements.md#fr-033) – Kategorien zeitweise deaktivieren. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Lernen für einen Tag deaktiviert und eine Idee Lernen plus Kreativität zugeordnet ist.
 - **When:** für diesen Tag vorgeschlagen wird.
@@ -306,7 +306,7 @@ Anforderung: [FR-033](functional-requirements.md#fr-033) – Kategorien zeitweis
 
 ## AC-FR-034
 
-Anforderung: [FR-034](functional-requirements.md#fr-034) – Bevorzugte Zeitfenster. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-034](functional-requirements.md#fr-034) – Bevorzugte Zeitfenster. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Fitness 10–14 Uhr bevorzugt und eine Stunde Dauer bekannt ist.
 - **When:** 13:30 oder außerhalb des Vorzugsfensters geplant wird.
@@ -315,7 +315,7 @@ Anforderung: [FR-034](functional-requirements.md#fr-034) – Bevorzugte Zeitfens
 
 ## AC-FR-035
 
-Anforderung: [FR-035](functional-requirements.md#fr-035) – Nicht verfügbare Zeitfenster. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-035](functional-requirements.md#fr-035) – Nicht verfügbare Zeitfenster. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein Zeitfenster nicht verfügbar ist.
 - **When:** ein überlappender Eintrag geplant oder verschoben wird.
@@ -324,7 +324,7 @@ Anforderung: [FR-035](functional-requirements.md#fr-035) – Nicht verfügbare Z
 
 ## AC-FR-036
 
-Anforderung: [FR-036](functional-requirements.md#fr-036) – Wiederkehrende Aktivitäten. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-036](functional-requirements.md#fr-036) – Wiederkehrende Aktivitäten. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Wiederholung einen gesperrten Termin trifft.
 - **When:** die Serie vorgeschlagen wird.
@@ -333,7 +333,7 @@ Anforderung: [FR-036](functional-requirements.md#fr-036) – Wiederkehrende Akti
 
 ## AC-FR-037
 
-Anforderung: [FR-037](functional-requirements.md#fr-037) – Vorschläge für freie Slots nur optional. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-037](functional-requirements.md#fr-037) – Vorschläge für freie Slots nur optional. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Woche freie Zeit enthält.
 - **When:** die Ansicht geöffnet bzw. ausdrücklich Vorschläge für einen Slot angefordert werden.
@@ -342,7 +342,7 @@ Anforderung: [FR-037](functional-requirements.md#fr-037) – Vorschläge für fr
 
 ## AC-FR-038
 
-Anforderung: [FR-038](functional-requirements.md#fr-038) – Zeitkonflikte und vollständige Einpassung. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-038](functional-requirements.md#fr-038) – Zeitkonflikte und vollständige Einpassung. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein Slot 60 Minuten frei ist und die notwendige Gesamtzeit 75 Minuten beträgt.
 - **When:** die Idee eingetragen werden soll.
@@ -352,7 +352,7 @@ Anforderung: [FR-038](functional-requirements.md#fr-038) – Zeitkonflikte und v
 
 ## AC-FR-039
 
-Anforderung: [FR-039](functional-requirements.md#fr-039) – Bewusst unverplante Zeit schützen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-039](functional-requirements.md#fr-039) – Bewusst unverplante Zeit schützen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein Zeitraum bewusst frei markiert ist.
 - **When:** Plan oder Vorschlagsfunktion geöffnet wird.
@@ -361,7 +361,7 @@ Anforderung: [FR-039](functional-requirements.md#fr-039) – Bewusst unverplante
 
 ## AC-FR-040
 
-Anforderung: [FR-040](functional-requirements.md#fr-040) – Bekannte eigene Aktivität direkt planen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-040](functional-requirements.md#fr-040) – Bekannte eigene Aktivität direkt planen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine eigene Idee bekannt ist.
 - **When:** sie direkt für einen verfügbaren Slot gewählt wird.
@@ -370,7 +370,7 @@ Anforderung: [FR-040](functional-requirements.md#fr-040) – Bekannte eigene Akt
 
 ## AC-FR-041
 
-Anforderung: [FR-041](functional-requirements.md#fr-041) – Jahreszeit. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-041](functional-requirements.md#fr-041) – Jahreszeit. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Idee nur für eine Saison geeignet dokumentiert ist.
 - **When:** eine andere Saison zwingend gewählt wird.
@@ -379,7 +379,7 @@ Anforderung: [FR-041](functional-requirements.md#fr-041) – Jahreszeit. Status:
 
 ## AC-FR-042
 
-Anforderung: [FR-042](functional-requirements.md#fr-042) – Wetterkontext. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-042](functional-requirements.md#fr-042) – Wetterkontext. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Idee trockenes Wetter erfordert und Regen manuell bestätigt ist.
 - **When:** Wetter zwingend geprüft wird.
@@ -388,7 +388,7 @@ Anforderung: [FR-042](functional-requirements.md#fr-042) – Wetterkontext. Stat
 
 ## AC-FR-043
 
-Anforderung: [FR-043](functional-requirements.md#fr-043) – Tageslicht. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-043](functional-requirements.md#fr-043) – Tageslicht. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Idee Tageslicht benötigt, dessen Verfügbarkeit unbekannt ist.
 - **When:** die Auswahl erfolgt.
@@ -397,7 +397,7 @@ Anforderung: [FR-043](functional-requirements.md#fr-043) – Tageslicht. Status:
 
 ## AC-FR-044
 
-Anforderung: [FR-044](functional-requirements.md#fr-044) – Tageszeit als Aktivitätsvoraussetzung. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-044](functional-requirements.md#fr-044) – Tageszeit als Aktivitätsvoraussetzung. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Idee sachlich nur tagsüber möglich dokumentiert ist.
 - **When:** eine andere Uhrzeit gewählt wird.
@@ -406,7 +406,7 @@ Anforderung: [FR-044](functional-requirements.md#fr-044) – Tageszeit als Aktiv
 
 ## AC-FR-045
 
-Anforderung: [FR-045](functional-requirements.md#fr-045) – Entfernung und Anreise. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-045](functional-requirements.md#fr-045) – Entfernung und Anreise. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Entfernung bekannt, die Anreisedauer aber unbekannt ist.
 - **When:** ein hartes Gesamtzeitlimit gilt.
@@ -415,7 +415,7 @@ Anforderung: [FR-045](functional-requirements.md#fr-045) – Entfernung und Anre
 
 ## AC-FR-046
 
-Anforderung: [FR-046](functional-requirements.md#fr-046) – Öffnungszeiten. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-046](functional-requirements.md#fr-046) – Öffnungszeiten. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Öffnungsdaten unbekannt oder nicht für den geplanten Tag bestätigt sind.
 - **When:** Verfügbarkeit beurteilt wird.
@@ -424,7 +424,7 @@ Anforderung: [FR-046](functional-requirements.md#fr-046) – Öffnungszeiten. St
 
 ## AC-FR-047
 
-Anforderung: [FR-047](functional-requirements.md#fr-047) – Kontextquelle und manuell/automatisch unterscheiden. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-047](functional-requirements.md#fr-047) – Kontextquelle und manuell/automatisch unterscheiden. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein Kontextwert manuell für heute angegeben wurde.
 - **When:** für einen anderen Tag geplant wird.
@@ -433,7 +433,7 @@ Anforderung: [FR-047](functional-requirements.md#fr-047) – Kontextquelle und m
 
 ## AC-FR-048
 
-Anforderung: [FR-048](functional-requirements.md#fr-048) – Freiwillige Durchführungsmeldung. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-048](functional-requirements.md#fr-048) – Freiwillige Durchführungsmeldung. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Aktivität vorgeschlagen oder geplant war.
 - **When:** Rückmeldung übersprungen oder eine Ausführung eingetragen wird.
@@ -442,7 +442,7 @@ Anforderung: [FR-048](functional-requirements.md#fr-048) – Freiwillige Durchf�
 
 ## AC-FR-049
 
-Anforderung: [FR-049](functional-requirements.md#fr-049) – Erwartete und tatsächliche Freude. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-049](functional-requirements.md#fr-049) – Erwartete und tatsächliche Freude. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** nur erwartete Freude eingetragen ist.
 - **When:** eine Erfahrung betrachtet wird.
@@ -451,7 +451,7 @@ Anforderung: [FR-049](functional-requirements.md#fr-049) – Erwartete und tats�
 
 ## AC-FR-050
 
-Anforderung: [FR-050](functional-requirements.md#fr-050) – Wiederholungswunsch. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-050](functional-requirements.md#fr-050) – Wiederholungswunsch. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Erfahrung positiv war, Wiederholung aber nicht gewünscht ist.
 - **When:** Rückmeldung gespeichert wird.
@@ -460,7 +460,7 @@ Anforderung: [FR-050](functional-requirements.md#fr-050) – Wiederholungswunsch
 
 ## AC-FR-051
 
-Anforderung: [FR-051](functional-requirements.md#fr-051) – Aktivitätsverlauf. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-051](functional-requirements.md#fr-051) – Aktivitätsverlauf. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** zwei freiwillige Durchführungsmeldungen bestehen.
 - **When:** eine davon gelöscht wird.
@@ -469,7 +469,7 @@ Anforderung: [FR-051](functional-requirements.md#fr-051) – Aktivitätsverlauf.
 
 ## AC-FR-052
 
-Anforderung: [FR-052](functional-requirements.md#fr-052) – Erfahrungen optional berücksichtigen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-052](functional-requirements.md#fr-052) – Erfahrungen optional berücksichtigen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Erfahrungseinfluss deaktiviert ist.
 - **When:** eine Auswahl erfolgt.
@@ -478,7 +478,7 @@ Anforderung: [FR-052](functional-requirements.md#fr-052) – Erfahrungen optiona
 
 ## AC-FR-053
 
-Anforderung: [FR-053](functional-requirements.md#fr-053) – Eigene Kategorien. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-053](functional-requirements.md#fr-053) – Eigene Kategorien. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine eigene Kategorie einer Idee zugeordnet ist.
 - **When:** die Kategorie ausgeblendet oder entfernt wird.
@@ -487,7 +487,7 @@ Anforderung: [FR-053](functional-requirements.md#fr-053) – Eigene Kategorien. 
 
 ## AC-FR-054
 
-Anforderung: [FR-054](functional-requirements.md#fr-054) – Persönliche Voraussetzungen speichern. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-054](functional-requirements.md#fr-054) – Persönliche Voraussetzungen speichern. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein Gerät als vorhanden bestätigt und später entfernt wird.
 - **When:** erneut ausgewählt oder ein betroffener Plan geprüft wird.
@@ -496,7 +496,7 @@ Anforderung: [FR-054](functional-requirements.md#fr-054) – Persönliche Voraus
 
 ## AC-FR-055
 
-Anforderung: [FR-055](functional-requirements.md#fr-055) – Änderbare Standardfilter. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-055](functional-requirements.md#fr-055) – Änderbare Standardfilter. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Standards geladen und für heute geändert wurden.
 - **When:** nur heutige Werte oder die Standards zurückgesetzt werden.
@@ -505,7 +505,7 @@ Anforderung: [FR-055](functional-requirements.md#fr-055) – Änderbare Standard
 
 ## AC-FR-056
 
-Anforderung: [FR-056](functional-requirements.md#fr-056) – Persönliche Daten speichern. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-056](functional-requirements.md#fr-056) – Persönliche Daten speichern. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine bestätigte Änderung gespeichert werden soll.
 - **When:** Speichern gelingt oder fehlschlägt und später erneut geöffnet wird.
@@ -514,7 +514,7 @@ Anforderung: [FR-056](functional-requirements.md#fr-056) – Persönliche Daten 
 
 ## AC-FR-057
 
-Anforderung: [FR-057](functional-requirements.md#fr-057) – Persönliche Daten exportieren. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-057](functional-requirements.md#fr-057) – Persönliche Daten exportieren. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** synthetische persönliche Daten vorliegen.
 - **When:** Export ausdrücklich angefordert wird.
@@ -523,7 +523,7 @@ Anforderung: [FR-057](functional-requirements.md#fr-057) – Persönliche Daten 
 
 ## AC-FR-058
 
-Anforderung: [FR-058](functional-requirements.md#fr-058) – Datenimport mit Vorschau und Bestätigung. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-058](functional-requirements.md#fr-058) – Datenimport mit Vorschau und Bestätigung. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** gültiger Export sowie beschädigte/unbekannte Version als Gegenprobe vorliegen.
 - **When:** Import geprüft und bestätigt oder abgebrochen wird.
@@ -533,7 +533,7 @@ Anforderung: [FR-058](functional-requirements.md#fr-058) – Datenimport mit Vor
 
 ## AC-FR-059
 
-Anforderung: [FR-059](functional-requirements.md#fr-059) – Persönliche Daten löschen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [FR-059](functional-requirements.md#fr-059) – Persönliche Daten löschen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** persönliche Einträge und eine extern gespeicherte Exportdatei bestehen.
 - **When:** Löschen bestätigt wird.
@@ -542,7 +542,7 @@ Anforderung: [FR-059](functional-requirements.md#fr-059) – Persönliche Daten 
 
 ## AC-NFR-001
 
-Anforderung: [NFR-001](non-functional-requirements.md#nfr-001) – Verständlicher Einstieg. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-001](non-functional-requirements.md#nfr-001) – Verständlicher Einstieg. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein neuer Zustand ohne Profil vorliegt.
 - **When:** Entdecken geöffnet wird.
@@ -551,7 +551,7 @@ Anforderung: [NFR-001](non-functional-requirements.md#nfr-001) – Verständlich
 
 ## AC-NFR-002
 
-Anforderung: [NFR-002](non-functional-requirements.md#nfr-002) – Geringer Eingabeaufwand. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-002](non-functional-requirements.md#nfr-002) – Geringer Eingabeaufwand. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein Auswahlkontext und optionale weitere Angaben vorliegen.
 - **When:** eine Idee gesucht wird.
@@ -560,7 +560,7 @@ Anforderung: [NFR-002](non-functional-requirements.md#nfr-002) – Geringer Eing
 
 ## AC-NFR-003
 
-Anforderung: [NFR-003](non-functional-requirements.md#nfr-003) – Responsive Darstellung. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-003](non-functional-requirements.md#nfr-003) – Responsive Darstellung. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** die Kernansichten bei 320 CSS-Pixeln und einer Desktopansicht geprüft werden.
 - **When:** Pool, Details und freigegebene Planfunktionen bedient werden.
@@ -569,7 +569,7 @@ Anforderung: [NFR-003](non-functional-requirements.md#nfr-003) – Responsive Da
 
 ## AC-NFR-004
 
-Anforderung: [NFR-004](non-functional-requirements.md#nfr-004) – Tastaturbedienbarkeit. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-004](non-functional-requirements.md#nfr-004) – Tastaturbedienbarkeit. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** nur Tastatur als Eingabemittel verwendet wird.
 - **When:** Kernabläufe durchlaufen und Dialoge geöffnet/geschlossen werden.
@@ -578,7 +578,7 @@ Anforderung: [NFR-004](non-functional-requirements.md#nfr-004) – Tastaturbedie
 
 ## AC-NFR-005
 
-Anforderung: [NFR-005](non-functional-requirements.md#nfr-005) – Barrierefreiheit als prüfbare Grundlage. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-005](non-functional-requirements.md#nfr-005) – Barrierefreiheit als prüfbare Grundlage. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** die späteren Kernansichten auf Beschriftungen und Kontraste geprüft werden.
 - **When:** Eingaben, Fehler und Status betrachtet werden.
@@ -587,7 +587,7 @@ Anforderung: [NFR-005](non-functional-requirements.md#nfr-005) – Barrierefreih
 
 ## AC-NFR-006
 
-Anforderung: [NFR-006](non-functional-requirements.md#nfr-006) – Datenschutz und transparente Übertragung. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-006](non-functional-requirements.md#nfr-006) – Datenschutz und transparente Übertragung. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** der vorgeschlagene Kern ohne externe Integration verwendet wird.
 - **When:** persönliche Angaben eingegeben oder exportiert werden.
@@ -596,7 +596,7 @@ Anforderung: [NFR-006](non-functional-requirements.md#nfr-006) – Datenschutz u
 
 ## AC-NFR-007
 
-Anforderung: [NFR-007](non-functional-requirements.md#nfr-007) – Datensparsamkeit. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-007](non-functional-requirements.md#nfr-007) – Datensparsamkeit. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** nur Zeit/Budget/Umgebung zur Wahl nötig sind.
 - **When:** ein neuer Kontext entsteht.
@@ -605,7 +605,7 @@ Anforderung: [NFR-007](non-functional-requirements.md#nfr-007) – Datensparsamk
 
 ## AC-NFR-008
 
-Anforderung: [NFR-008](non-functional-requirements.md#nfr-008) – Sichere Verarbeitung fremder Texte. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-008](non-functional-requirements.md#nfr-008) – Sichere Verarbeitung fremder Texte. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** synthetische Titel mit HTML-/Skriptzeichen vorliegen.
 - **When:** sie angezeigt oder im unterstützten Umfang importiert werden.
@@ -614,7 +614,7 @@ Anforderung: [NFR-008](non-functional-requirements.md#nfr-008) – Sichere Verar
 
 ## AC-NFR-009
 
-Anforderung: [NFR-009](non-functional-requirements.md#nfr-009) – Datenintegrität beim Import. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-009](non-functional-requirements.md#nfr-009) – Datenintegrität beim Import. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** ein bestehender Bestand und ein ungültiger/abgebrochener Import vorliegen.
 - **When:** Import durchgeführt werden soll.
@@ -623,7 +623,7 @@ Anforderung: [NFR-009](non-functional-requirements.md#nfr-009) – Datenintegrit
 
 ## AC-NFR-010
 
-Anforderung: [NFR-010](non-functional-requirements.md#nfr-010) – Zuverlässige Speicherung. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-010](non-functional-requirements.md#nfr-010) – Zuverlässige Speicherung. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Speicherung im späteren Prüffall absichtlich fehlschlägt.
 - **When:** eine Änderung bestätigt wird.
@@ -632,7 +632,7 @@ Anforderung: [NFR-010](non-functional-requirements.md#nfr-010) – Zuverlässige
 
 ## AC-NFR-011
 
-Anforderung: [NFR-011](non-functional-requirements.md#nfr-011) – Wartbarkeit und Nachvollziehbarkeit. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-011](non-functional-requirements.md#nfr-011) – Wartbarkeit und Nachvollziehbarkeit. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Kernfunktion später geändert wird.
 - **When:** ihr Prüfnachweis zusammengestellt wird.
@@ -641,7 +641,7 @@ Anforderung: [NFR-011](non-functional-requirements.md#nfr-011) – Wartbarkeit u
 
 ## AC-NFR-012
 
-Anforderung: [NFR-012](non-functional-requirements.md#nfr-012) – Verständliche Empfehlung. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-012](non-functional-requirements.md#nfr-012) – Verständliche Empfehlung. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Idee nur unter den manuell bestätigten Angaben passt.
 - **When:** die Erklärung gelesen wird.
@@ -650,7 +650,7 @@ Anforderung: [NFR-012](non-functional-requirements.md#nfr-012) – Verständlich
 
 ## AC-NFR-013
 
-Anforderung: [NFR-013](non-functional-requirements.md#nfr-013) – Erweiterbarkeit persönlicher Daten. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-013](non-functional-requirements.md#nfr-013) – Erweiterbarkeit persönlicher Daten. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine unbekannte Formatversion vorliegt.
 - **When:** ein Import geprüft wird.
@@ -668,7 +668,7 @@ Anforderung: [NFR-014](non-functional-requirements.md#nfr-014) – Lade- und Ant
 
 ## AC-NFR-015
 
-Anforderung: [NFR-015](non-functional-requirements.md#nfr-015) – Geringe Betriebskosten. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-015](non-functional-requirements.md#nfr-015) – Geringe Betriebskosten. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** die spätere technische Lösung zur Freigabe vorliegt.
 - **When:** Kernfunktionen und Abhängigkeiten geprüft werden.
@@ -677,7 +677,7 @@ Anforderung: [NFR-015](non-functional-requirements.md#nfr-015) – Geringe Betri
 
 ## AC-NFR-016
 
-Anforderung: [NFR-016](non-functional-requirements.md#nfr-016) – Unnötige Drittanbieter vermeiden. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-016](non-functional-requirements.md#nfr-016) – Unnötige Drittanbieter vermeiden. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** keine optionalen Integrationen eingerichtet sind.
 - **When:** die freigegebenen Kernabläufe benutzt werden.
@@ -686,7 +686,7 @@ Anforderung: [NFR-016](non-functional-requirements.md#nfr-016) – Unnötige Dri
 
 ## AC-NFR-017
 
-Anforderung: [NFR-017](non-functional-requirements.md#nfr-017) – Datenkontrolle ohne Produktkonto. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-017](non-functional-requirements.md#nfr-017) – Datenkontrolle ohne Produktkonto. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** keine Anmeldung bei einem Produktdienst vorliegt.
 - **When:** Kernwahl bzw. unterstützte persönliche Funktionen genutzt werden.
@@ -695,7 +695,7 @@ Anforderung: [NFR-017](non-functional-requirements.md#nfr-017) – Datenkontroll
 
 ## AC-NFR-018
 
-Anforderung: [NFR-018](non-functional-requirements.md#nfr-018) – Eindeutige Einheiten und Zeitgrenzen. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-018](non-functional-requirements.md#nfr-018) – Eindeutige Einheiten und Zeitgrenzen. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** Minuten, Euro und lokale Uhrzeiten in synthetischen Fällen verwendet werden.
 - **When:** zwei Werte verglichen oder ein ungültiges Intervall eingegeben werden.
@@ -704,7 +704,7 @@ Anforderung: [NFR-018](non-functional-requirements.md#nfr-018) – Eindeutige Ei
 
 ## AC-NFR-019
 
-Anforderung: [NFR-019](non-functional-requirements.md#nfr-019) – Selbstbestimmung und geringe Nutzungspflicht. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-019](non-functional-requirements.md#nfr-019) – Selbstbestimmung und geringe Nutzungspflicht. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine Person keine Rückmeldung gibt oder Zeit frei lässt.
 - **When:** sie die App später wieder öffnet.
@@ -713,7 +713,7 @@ Anforderung: [NFR-019](non-functional-requirements.md#nfr-019) – Selbstbestimm
 
 ## AC-NFR-020
 
-Anforderung: [NFR-020](non-functional-requirements.md#nfr-020) – Fehlertoleranz ohne stille Lockerung. Status: Entwurf; nicht fachlich freigegeben.
+Anforderung: [NFR-020](non-functional-requirements.md#nfr-020) – Fehlertoleranz ohne stille Lockerung. Status: Fachliche Anforderungsbasis mit Auftrag 004 angenommen; Softwareprüfung nicht ausgeführt.
 
 - **Given:** eine ungültige Eingabe oder leere passende Menge vorliegt.
 - **When:** das System reagieren soll.

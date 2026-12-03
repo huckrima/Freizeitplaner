@@ -1,10 +1,10 @@
 # Funktionale Anforderungen
 
-Stand: 2026-12-03 · REQ-001 · Übergang P02 → P03 · **Entwurf zur fachlichen Prüfung, keine Implementierungsfreigabe.**
+Stand: 2026-12-03 · REQ-001 nach Auftrag 004: fachliche Anforderungsbasis angenommen, MVP C (37 FR / 18 NFR) freigegeben. Neue P04-Detailregeln bleiben zur Prüfung; keine Implementierungsfreigabe.
 
-Der Katalog bildet die derzeitige Produktvision ab. Nicht jede Anforderung gehört ins MVP. MoSCoW für die Vision und für A/B/C sind getrennte Vorschläge; insbesondere bedeutet Must have hier **nicht freigegeben**. Quelle ist der ausdrückliche Arbeitsauftrag bzw. eine gekennzeichnete konzeptionelle Ableitung aus synthetischen Szenarien, kein empirisch bestätigter Bedarf.
+Der Katalog bildet die derzeitige Produktvision ab. Nicht jede Anforderung gehört ins MVP. Die Vision-Priorisierung bleibt eine Orientierung. Auftrag 004 hat den C-Must-have-Satz mit 37 FR als fachlichen MVP-Scope freigegeben; A/B sind vorbereitende Stufen. Should/Could sind nicht automatisch enthalten. Quelle ist der ausdrückliche Arbeitsauftrag bzw. eine gekennzeichnete konzeptionelle Ableitung aus synthetischen Szenarien, kein empirisch bestätigter Bedarf.
 
-Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen Releasevorschlag. A/B/C beziehen sich auf die [MVP-Varianten](mvp-options.md); R0–R6 auf die [vorgeschlagenen Inkremente](product-backlog.md). Should/Could sind nicht automatisch Teil des begrenzten C-Kerns. Quellen-/Entscheidungsbezüge ersetzen keine Freigabe. Vollständige Regel-, Bewertungs- und Datenmodellierung erfolgt erst in P04/P06.
+Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen Releasevorschlag. A/B/C beziehen sich auf die [MVP-Varianten](mvp-options.md); R0–R6 auf die [vorgeschlagenen Inkremente](product-backlog.md). Should/Could sind nicht automatisch Teil des begrenzten C-Kerns. Die Scope-Freigabe ersetzt keine Implementierungsfreigabe; neue Detailregeln aus P04 bleiben gesondert prüfpflichtig. Vollständige Regel-, Bewertungs- und Datenmodellierung erfolgt erst in P04/P06.
 
 ## A – Aktivitätenverwaltung
 
@@ -18,10 +18,10 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Begründung | Ohne eigene Vorarbeit Ideen finden. |
 | Quelle | Auftrag 003 §5 A; [Produktvision](../01-initiation/product-vision.md); [SZ01](use-cases.md#sz01), [SZ02](use-cases.md#sz02), [SZ09](use-cases.md#sz09) |
 | Priorität (vorläufig) | Vision: Must have; A: Must have; B: Must have; C: Must have |
-| Abhängigkeiten | Keine vorgelagerte Funktionsanforderung; fachliche Freigabe ausstehend.; Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
+| Abhängigkeiten | Keine vorgelagerte Funktionsanforderung; fachliche Basis angenommen, Detailregeln zur Prüfung.; Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-001](acceptance-criteria.md#ac-fr-001); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-002
 
@@ -36,7 +36,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-001](functional-requirements.md#fr-001); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-002](acceptance-criteria.md#ac-fr-002); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-003
 
@@ -51,7 +51,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-001](functional-requirements.md#fr-001), [FR-002](functional-requirements.md#fr-002); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-003](acceptance-criteria.md#ac-fr-003); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-004
 
@@ -66,7 +66,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-002](functional-requirements.md#fr-002), [FR-007](functional-requirements.md#fr-007); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-004](acceptance-criteria.md#ac-fr-004); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R2; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-005
 
@@ -76,12 +76,12 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Titel | Favoriten |
 | Beschreibung | Ideen freiwillig favorisieren, wieder entfavorisieren und als Auswahl anzeigen. |
 | Begründung | Wiederfinden ohne Leistungswertung. |
-| Quelle | Auftrag 003 §5 A; [Produktvision](../01-initiation/product-vision.md); [SZ08](use-cases.md#sz08), [SZ21](use-cases.md#sz21) |
+| Quelle | Auftrag 003 §5 A; Auftrag 004 §1 (Releasekorrektur); [Produktvision](../01-initiation/product-vision.md); [SZ08](use-cases.md#sz08), [SZ21](use-cases.md#sz21) |
 | Priorität (vorläufig) | Vision: Should have; A: Won't have in der betrachteten Version; B: Must have; C: Must have |
 | Abhängigkeiten | [FR-001](functional-requirements.md#fr-001); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-005](acceptance-criteria.md#ac-fr-005); zukünftige Prüfgrundlage, nicht ausgeführt |
-| Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Release-Zuordnung (Vorschlag) | R2; Korrektur ausdrücklich durch Auftrag 004; Favoriten bleiben B/C-Must-have |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-006
 
@@ -96,7 +96,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-001](functional-requirements.md#fr-001); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-006](acceptance-criteria.md#ac-fr-006); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R2; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-007
 
@@ -111,7 +111,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-001](functional-requirements.md#fr-001); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-007](acceptance-criteria.md#ac-fr-007); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ## B – Interessenprofil
 
@@ -128,7 +128,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-002](functional-requirements.md#fr-002); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O01](decision-proposals.md#dp-o01), [DP-O05](decision-proposals.md#dp-o05) |
 | Akzeptanzkriterien | [AC-FR-008](acceptance-criteria.md#ac-fr-008); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R2; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-009
 
@@ -143,7 +143,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-008](functional-requirements.md#fr-008); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O01](decision-proposals.md#dp-o01), [DP-O05](decision-proposals.md#dp-o05) |
 | Akzeptanzkriterien | [AC-FR-009](acceptance-criteria.md#ac-fr-009); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-010
 
@@ -158,7 +158,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-008](functional-requirements.md#fr-008); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O01](decision-proposals.md#dp-o01), [DP-O05](decision-proposals.md#dp-o05) |
 | Akzeptanzkriterien | [AC-FR-010](acceptance-criteria.md#ac-fr-010); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R5; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-011
 
@@ -173,7 +173,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-008](functional-requirements.md#fr-008); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O01](decision-proposals.md#dp-o01), [DP-O05](decision-proposals.md#dp-o05) |
 | Akzeptanzkriterien | [AC-FR-011](acceptance-criteria.md#ac-fr-011); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-012
 
@@ -188,7 +188,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-008](functional-requirements.md#fr-008); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O01](decision-proposals.md#dp-o01), [DP-O05](decision-proposals.md#dp-o05) |
 | Akzeptanzkriterien | [AC-FR-012](acceptance-criteria.md#ac-fr-012); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R2; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ## C – Spontaner Entdeckungsmodus
 
@@ -205,7 +205,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-007](functional-requirements.md#fr-007); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-013](acceptance-criteria.md#ac-fr-013); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-014
 
@@ -220,7 +220,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-014](acceptance-criteria.md#ac-fr-014); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-015
 
@@ -235,7 +235,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-015](acceptance-criteria.md#ac-fr-015); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-016
 
@@ -250,7 +250,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-007](functional-requirements.md#fr-007), [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-016](acceptance-criteria.md#ac-fr-016); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-017
 
@@ -265,7 +265,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-017](acceptance-criteria.md#ac-fr-017); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-018
 
@@ -280,7 +280,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-018](acceptance-criteria.md#ac-fr-018); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-019
 
@@ -295,7 +295,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-019](acceptance-criteria.md#ac-fr-019); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-020
 
@@ -310,7 +310,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-014](functional-requirements.md#fr-014); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-020](acceptance-criteria.md#ac-fr-020); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-021
 
@@ -325,7 +325,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-021](acceptance-criteria.md#ac-fr-021); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-022
 
@@ -340,7 +340,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-027](functional-requirements.md#fr-027); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-022](acceptance-criteria.md#ac-fr-022); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-023
 
@@ -355,7 +355,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-007](functional-requirements.md#fr-007); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-023](acceptance-criteria.md#ac-fr-023); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-024
 
@@ -370,7 +370,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-025](functional-requirements.md#fr-025), [FR-023](functional-requirements.md#fr-023); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-024](acceptance-criteria.md#ac-fr-024); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-025
 
@@ -385,7 +385,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-025](acceptance-criteria.md#ac-fr-025); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-026
 
@@ -400,7 +400,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-023](functional-requirements.md#fr-023), [FR-025](functional-requirements.md#fr-025); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-026](acceptance-criteria.md#ac-fr-026); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-027
 
@@ -415,7 +415,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-001](functional-requirements.md#fr-001), [FR-013](functional-requirements.md#fr-013), [FR-023](functional-requirements.md#fr-023), [FR-025](functional-requirements.md#fr-025); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O05](decision-proposals.md#dp-o05), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-027](acceptance-criteria.md#ac-fr-027); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ## D – Tages- und Wochenplanung
 
@@ -429,10 +429,10 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Begründung | Freizeit über einzelne Vorschläge hinaus gestalten. |
 | Quelle | Auftrag 003 §5 D; [Produktvision](../01-initiation/product-vision.md); [SZ05](use-cases.md#sz05), [SZ06](use-cases.md#sz06), [SZ13](use-cases.md#sz13), [SZ15](use-cases.md#sz15) |
 | Priorität (vorläufig) | Vision: Must have; A: Won't have in der betrachteten Version; B: Won't have in der betrachteten Version; C: Must have |
-| Abhängigkeiten | Keine vorgelagerte Funktionsanforderung; fachliche Freigabe ausstehend.; Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
+| Abhängigkeiten | Keine vorgelagerte Funktionsanforderung; fachliche Basis angenommen, Detailregeln zur Prüfung.; Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-028](acceptance-criteria.md#ac-fr-028); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R3; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-029
 
@@ -447,7 +447,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-028](functional-requirements.md#fr-028); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-029](acceptance-criteria.md#ac-fr-029); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R3; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-030
 
@@ -462,7 +462,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-029](functional-requirements.md#fr-029); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-030](acceptance-criteria.md#ac-fr-030); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R3; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-031
 
@@ -477,7 +477,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-027](functional-requirements.md#fr-027), [FR-029](functional-requirements.md#fr-029), [FR-030](functional-requirements.md#fr-030), [FR-038](functional-requirements.md#fr-038), [FR-033](functional-requirements.md#fr-033), [FR-034](functional-requirements.md#fr-034); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-031](acceptance-criteria.md#ac-fr-031); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R3; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-032
 
@@ -492,7 +492,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-031](functional-requirements.md#fr-031); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-032](acceptance-criteria.md#ac-fr-032); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R3; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-033
 
@@ -507,7 +507,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-002](functional-requirements.md#fr-002), [FR-028](functional-requirements.md#fr-028); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-033](acceptance-criteria.md#ac-fr-033); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R3; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-034
 
@@ -522,7 +522,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-029](functional-requirements.md#fr-029), [FR-025](functional-requirements.md#fr-025); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-034](acceptance-criteria.md#ac-fr-034); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R3; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-035
 
@@ -537,7 +537,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-029](functional-requirements.md#fr-029); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-035](acceptance-criteria.md#ac-fr-035); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R3; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-036
 
@@ -552,7 +552,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-029](functional-requirements.md#fr-029), [FR-035](functional-requirements.md#fr-035), [FR-038](functional-requirements.md#fr-038); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-036](acceptance-criteria.md#ac-fr-036); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-037
 
@@ -567,7 +567,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-027](functional-requirements.md#fr-027), [FR-029](functional-requirements.md#fr-029), [FR-033](functional-requirements.md#fr-033), [FR-039](functional-requirements.md#fr-039); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-037](acceptance-criteria.md#ac-fr-037); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R3; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-038
 
@@ -582,7 +582,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-014](functional-requirements.md#fr-014), [FR-029](functional-requirements.md#fr-029), [FR-035](functional-requirements.md#fr-035), [FR-039](functional-requirements.md#fr-039); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-FR-038](acceptance-criteria.md#ac-fr-038); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R3; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-039
 
@@ -597,7 +597,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-030](functional-requirements.md#fr-030); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-039](acceptance-criteria.md#ac-fr-039); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R3; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-040
 
@@ -612,7 +612,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-004](functional-requirements.md#fr-004), [FR-029](functional-requirements.md#fr-029), [FR-038](functional-requirements.md#fr-038); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-040](acceptance-criteria.md#ac-fr-040); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R3; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ## E – Kontextsystem
 
@@ -629,7 +629,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06); weitere offene Registerfragen: O07 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-FR-041](acceptance-criteria.md#ac-fr-041); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-042
 
@@ -644,7 +644,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06); weitere offene Registerfragen: O07 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-FR-042](acceptance-criteria.md#ac-fr-042); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-043
 
@@ -659,7 +659,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06); weitere offene Registerfragen: O07 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-FR-043](acceptance-criteria.md#ac-fr-043); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-044
 
@@ -674,7 +674,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06); weitere offene Registerfragen: O07 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-FR-044](acceptance-criteria.md#ac-fr-044); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-045
 
@@ -689,7 +689,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-019](functional-requirements.md#fr-019); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06); weitere offene Registerfragen: O07 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-FR-045](acceptance-criteria.md#ac-fr-045); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-046
 
@@ -704,7 +704,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-044](functional-requirements.md#fr-044); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06); weitere offene Registerfragen: O07 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-FR-046](acceptance-criteria.md#ac-fr-046); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-047
 
@@ -719,7 +719,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06), [DP-O14](decision-proposals.md#dp-o14); weitere offene Registerfragen: O07 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-FR-047](acceptance-criteria.md#ac-fr-047); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ## F – Erfahrungsprofil
 
@@ -736,7 +736,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-001](functional-requirements.md#fr-001); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O01](decision-proposals.md#dp-o01), [DP-O05](decision-proposals.md#dp-o05) |
 | Akzeptanzkriterien | [AC-FR-048](acceptance-criteria.md#ac-fr-048); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R5; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-049
 
@@ -751,7 +751,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-048](functional-requirements.md#fr-048); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O01](decision-proposals.md#dp-o01), [DP-O05](decision-proposals.md#dp-o05) |
 | Akzeptanzkriterien | [AC-FR-049](acceptance-criteria.md#ac-fr-049); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R5; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-050
 
@@ -766,7 +766,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-048](functional-requirements.md#fr-048); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O01](decision-proposals.md#dp-o01), [DP-O05](decision-proposals.md#dp-o05) |
 | Akzeptanzkriterien | [AC-FR-050](acceptance-criteria.md#ac-fr-050); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R5; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-051
 
@@ -781,7 +781,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-048](functional-requirements.md#fr-048); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O01](decision-proposals.md#dp-o01), [DP-O05](decision-proposals.md#dp-o05) |
 | Akzeptanzkriterien | [AC-FR-051](acceptance-criteria.md#ac-fr-051); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R5; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-052
 
@@ -796,7 +796,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-008](functional-requirements.md#fr-008), [FR-049](functional-requirements.md#fr-049), [FR-050](functional-requirements.md#fr-050), [FR-051](functional-requirements.md#fr-051); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O01](decision-proposals.md#dp-o01), [DP-O05](decision-proposals.md#dp-o05) |
 | Akzeptanzkriterien | [AC-FR-052](acceptance-criteria.md#ac-fr-052); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R5; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ## G – Persönliche Einstellungen und Daten
 
@@ -813,7 +813,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-002](functional-requirements.md#fr-002); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-053](acceptance-criteria.md#ac-fr-053); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-054
 
@@ -828,7 +828,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-016](functional-requirements.md#fr-016); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-054](acceptance-criteria.md#ac-fr-054); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R2; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-055
 
@@ -843,7 +843,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O06](decision-proposals.md#dp-o06) |
 | Akzeptanzkriterien | [AC-FR-055](acceptance-criteria.md#ac-fr-055); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R4; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Als langfristige Anforderungsbasis angenommen; außerhalb des C-Must-have-Scope, keine automatische Umfangserweiterung |
 
 ### FR-056
 
@@ -858,7 +858,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-004](functional-requirements.md#fr-004), [FR-008](functional-requirements.md#fr-008), [FR-054](functional-requirements.md#fr-054); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02); weitere offene Registerfragen: O04 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-FR-056](acceptance-criteria.md#ac-fr-056); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R2; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-057
 
@@ -873,7 +873,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-056](functional-requirements.md#fr-056); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02); weitere offene Registerfragen: O04 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-FR-057](acceptance-criteria.md#ac-fr-057); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R2; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-058
 
@@ -888,7 +888,7 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-057](functional-requirements.md#fr-057); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02), [DP-O14](decision-proposals.md#dp-o14); weitere offene Registerfragen: O04 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-FR-058](acceptance-criteria.md#ac-fr-058); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R2; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |
 
 ### FR-059
 
@@ -903,4 +903,4 @@ Jede Anforderung hat eine stabile ID, eine zentrale Akzeptanzreferenz und einen 
 | Abhängigkeiten | [FR-056](functional-requirements.md#fr-056); Entscheidungsvorlagen: [DP-O02](decision-proposals.md#dp-o02); weitere offene Registerfragen: O04 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-FR-059](acceptance-criteria.md#ac-fr-059); zukünftige Prüfgrundlage, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R2; Variante und Freigabe bestimmen den Umfang |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Anforderungsbasis und C-MVP-Zugehörigkeit durch Auftrag 004 angenommen (D015); Detailregeln/Implementierung nicht automatisch freigegeben |

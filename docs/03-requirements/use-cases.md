@@ -1,6 +1,6 @@
 # Anwendungsszenarien
 
-Stand: 2026-12-03 · REQ-001 · Übergang P02 → P03 · **Entwurf zur fachlichen Prüfung, keine Implementierungsfreigabe.**
+Stand: 2026-12-03 · REQ-001 nach Auftrag 004: fachliche Anforderungsbasis angenommen, MVP C (37 FR / 18 NFR) freigegeben. Neue P04-Detailregeln bleiben zur Prüfung; keine Implementierungsfreigabe.
 
 **Alle 21 Szenarien sind synthetisch und konzeptionell analysiert. Keine Person wurde beobachtet oder befragt; kein Nutzertest wurde durchgeführt.** Werte wie 0 Euro, Minuten oder Uhrzeiten sind ausschließlich Beispiele aus dem Auftrag bzw. synthetische Randfälle. Sie sind keine verifizierten Angaben zu realen Angeboten oder privaten Lebensumständen.
 
@@ -321,4 +321,4 @@ Prüfgrundlagen können mit einem kleinen synthetischen Pool entstehen: eine Ide
 | Unzulässiges Systemverhalten | Favorit über harten Ausschluss stellen, Standards heimlich global ändern oder Planungen löschen. |
 | Alternative Abläufe | Änderung abbrechen, Ausschluss explizit aufheben oder konkrete Planänderung separat bestätigen. |
 | Verknüpfte Anforderungen | [FR-002](functional-requirements.md#fr-002), [FR-004](functional-requirements.md#fr-004), [FR-005](functional-requirements.md#fr-005), [FR-006](functional-requirements.md#fr-006), [FR-008](functional-requirements.md#fr-008), [FR-012](functional-requirements.md#fr-012), [FR-025](functional-requirements.md#fr-025), [FR-033](functional-requirements.md#fr-033), [FR-034](functional-requirements.md#fr-034), [FR-052](functional-requirements.md#fr-052), [FR-053](functional-requirements.md#fr-053), [FR-054](functional-requirements.md#fr-054), [FR-055](functional-requirements.md#fr-055); [NFR-002](non-functional-requirements.md#nfr-002) |
-| Offene Annahmen | Standardfilter/eigene Kategorien/Favoriten sind Zusatz; Kern deckt nur freigegebene Teilfunktionen. |
+| Offene Annahmen | Favoriten sind B/C-Must-have in R2 (Korrektur Auftrag 004); eigene Kategorien und Standardfilter bleiben Zusatz. Kern deckt nur freigegebene Teilfunktionen. |

@@ -1,6 +1,6 @@
 # Projektauftrag – Freizeitplaner
 
-Stand: 2026-12-03 · INIT-001 · P01 · Entwurf zur Abnahme.
+Stand: 2026-12-03 · INIT-001 durch Auftrag 002 angenommen; aktuelle fachliche Fortschreibung durch Auftrag 004.
 
 ## Auftrag und Verantwortung
 
@@ -29,7 +29,7 @@ Für spätere Produktziele werden in P03 geeignete Abnahmekriterien festgelegt. 
 
 Repository-Ausgangszustand und Zugang prüfen; elf vorgegebene Dokumente erstellen; deutsche Dokumentation und englische technische Pfad-/Branch-Namen verwenden; Inhalte, Datenschutz und relative Links prüfen; sinnvolle Commits und einen PR zur Prüfung bereitstellen; Dateien nach dem Schreiben aus dem Repository erneut lesen; tatsächliche Ergebnisse berichten.
 
-Die vorgeschlagenen Funktionsbereiche werden konzeptionell erfasst: Aktivitätenbibliothek, Interessenprofil, spontaner Entdeckungsmodus, Tages-/Wochenplanung, anpassbare Lebensbereiche und langfristig ein freiwilliges Erfahrungsprofil. Ihre Zuordnung zu Releases ist noch offen.
+Die vorgeschlagenen Funktionsbereiche werden konzeptionell erfasst: Aktivitätenbibliothek, Interessenprofil, spontaner Entdeckungsmodus, Tages-/Wochenplanung, anpassbare Lebensbereiche und langfristig ein freiwilliges Erfahrungsprofil. Die aktuelle fachliche C-MVP-Auswahl umfasst nach D015 genau 37 FR und 18 NFR Must-have; weitere Visionsteile erweitern diesen Umfang nicht. Die Inkremente im [Backlog](../03-requirements/product-backlog.md) bleiben fachliche Planung, keine implementierten Releases.
 
 ## Abgrenzung
 
@@ -40,7 +40,7 @@ Nicht beauftragt sind Frontend, Backend, Frameworkauswahl oder -installation, ex
 | Stakeholder | Interesse / Verantwortung | Status |
 | --- | --- | --- |
 | Projektinhaber huckrima | Prioritäten, Umfang, Entscheidungen, fachliche Abnahme und Merge-Freigabe | Benannt |
-| Umsetzung durch Work / KI-Unterstützung | Autorisierte Arbeitspakete umsetzen, prüfen, dokumentieren und zur Prüfung vorlegen | Für INIT-001 beauftragt; keine eigene Freigabeinstanz |
+| Umsetzung durch Work / KI-Unterstützung | Autorisierte Arbeitspakete umsetzen, prüfen, dokumentieren und zur Prüfung vorlegen | Jeweils ausdrücklich beauftragter Umfang; keine eigene Freigabeinstanz |
 | Potenzielle Nutzer | Passende Freizeitideen und selbstbestimmte Planung | Annahme; Zielgruppen in P02 zu untersuchen |
 | Spätere Mitwirkende / Prüfende | Verständliche Dokumentation und prüfbare Änderungen | Noch nicht benannt; keine Teilnahme behauptet |
 
@@ -49,7 +49,7 @@ Nicht beauftragt sind Frontend, Backend, Frameworkauswahl oder -installation, ex
 - Das Repository bleibt öffentlich; sensible Daten und private Beispiele werden nicht übernommen.
 - Betriebskosten sollen möglichst gering oder null bleiben; es sind keine Budgets, Termine oder Aufwände freigegeben.
 - Lokale Speicherung ist bevorzugt; konkrete Architektur, Sicherung und mögliche Synchronisierung werden erst entschieden.
-- Ein zu breites Funktionsbild kann das MVP überladen. P03 muss einen begrenzten, abnehmbaren Umfang vorschlagen.
+- Ein zu breites Funktionsbild kann das MVP überladen. D015 begrenzt den C-MVP; neue Should-/Could-haves benötigen gesonderte Aufnahme.
 - Unvollständige Angaben können unpassende Empfehlungen verursachen. Umgang mit unbekannten Daten und Konflikten wird fachlich definiert.
 - Externe Wetter-, Orts- oder Öffnungszeitdaten können Kosten und Datenschutzfolgen haben; keine Integration ist freigegeben.
 - Eine ausstehende Lizenzentscheidung begrenzt die planbare Weiterverwendung; sie bleibt vor entsprechenden Freigaben zu klären.
@@ -59,3 +59,5 @@ Nicht beauftragt sind Frontend, Backend, Frameworkauswahl oder -installation, ex
 Die [Abnahmekriterien im Bericht](../reports/001-initiation.md) bilden den Prüfumfang ab. Bereitstellung zur Prüfung ist keine fachliche Annahme. Der Projektinhaber entscheidet über Annahme oder Nacharbeit. Scope-Änderungen werden im Issue und gegebenenfalls im [Entscheidungsprotokoll](../decisions/decision-log.md) festgehalten. Ein Merge setzt die ausdrückliche Freigabe voraus.
 
 Nächster möglicher Schritt ist ein gesondert beauftragtes P02-Arbeitspaket. Seine Empfehlung stellt keine Startfreigabe dar.
+
+Aktueller Phasen-/Abnahmestand: [Roadmap](roadmap.md). Dieser Projektauftrag bewahrt die Initiierungsgrundlage; die Produktpriorisierung O01/O02 ist durch Auftrag 004 entschieden, neue Fachdetails und Implementierung sind nicht automatisch freigegeben.
