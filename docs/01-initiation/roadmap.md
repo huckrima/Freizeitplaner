@@ -1,6 +1,6 @@
 # Vorläufige Roadmap
 
-Stand: 2026-12-03 · Phasenrahmen aus Arbeitsauftrag 001, Ausgestaltung zur Abnahme.
+Stand: 2026-12-03 · Phasenrahmen aus Arbeitsauftrag 001; Statusfortschreibung durch Arbeitsauftrag 002.
 
 Die Phasen strukturieren die Projektierung. Ihre Ergebnisse werden geprüft und bei neuen Erkenntnissen aktualisiert. Spätere Entwicklung erfolgt iterativ und inkrementell in kleinen, getesteten Releases. Die Tabelle enthält weder verbindliche Termine noch Aufwands- oder Budgetschätzungen. Ein Phasenübergang erfordert die fachliche Freigabe durch huckrima; eine Empfehlung oder das Ende eines Arbeitspakets startet keine Folgephase automatisch.
 
@@ -25,4 +25,6 @@ Die spätere Umsetzung eines Funktionsbereichs setzt konkrete Anforderungen vora
 
 ## Aktueller Stand
 
-P01 wird in INIT-001 zur Abnahme vorbereitet. M01 ist erst nach ausdrücklicher Annahme erreicht. P02–P10 sind geplant, nicht begonnen. Empfehlung für den nächsten Auftrag: P02 mit abstrahierten Nutzungssituationen und quellenbelegter Untersuchung bestehender Lösungen beauftragen. Dieser Vorschlag enthält keine Umsetzung oder Vorabfreigabe.
+P01 und M01 sind abgeschlossen: huckrima hat INIT-001 in Arbeitsauftrag 002 ausdrücklich angenommen. PR #2 wurde am 2026-12-03 als regulärer Merge-Commit `dc2f609239bc576c60a7d5ee98d33421c801d61c` nach Prüfung des freigegebenen Heads übernommen; Issue #1 ist geschlossen.
+
+P02 wurde mit RES-001 beauftragt. Die [Recherche](../02-research/market-overview.md) liegt zur Prüfung vor; M02 ist noch nicht abgenommen, insbesondere sind Zielgruppenpriorität und finale Positionierung offen. P03–P10 sind nicht begonnen. Empfehlung R06: gesonderter Arbeitsauftrag 003 zur Prüfung konkreter Nutzungssituationen und Anforderungs-/MVP-Abgrenzung unter Berücksichtigung offener P02-Fragen. Ein Übergang setzt entsprechende Freigabe voraus. Historischer Nachweis bleibt [Bericht 001](../reports/001-initiation.md); aktueller Nachweis ist [Bericht 002](../reports/002-market-research.md).

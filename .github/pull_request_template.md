@@ -47,4 +47,4 @@
 - Tatsächlicher PR-Autor (nach Eröffnung verifizieren):
 - Fachliche Freigabe durch huckrima: **ausstehend**.
 
-Keine selbstständige Freigabe durch die Umsetzung. Arbeitsauftrag 001 endet mit Bereitstellung zur Prüfung; **kein Merge und kein Auto-Merge**. Weitere Änderungen und spätere Merges folgen dem jeweiligen Auftrag und dokumentierter Freigabe. Achievements werden nicht garantiert und rechtfertigen keine Umgehung von Prüfungen.
+Keine selbstständige Freigabe durch die Umsetzung. **Ohne ausdrückliche Freigabe kein Merge und kein Auto-Merge.** Maßgeblich sind der jeweilige Arbeitsauftrag und der freigegebene Head-Stand. Bei einem autorisierten Merge: Head, Basis, Autor und Mergefähigkeit erneut prüfen; Merge-Methode aus der konkreten Freigabe verwenden; tatsächlichen Merge, neuen Basisstand und Issue-Abschluss dokumentieren. Achievements werden nicht garantiert und rechtfertigen keine Umgehung von Prüfungen.

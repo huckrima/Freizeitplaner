@@ -22,3 +22,17 @@ Stand: 2026-12-03. Alle Einträge sind **offen**, keine getroffenen Entscheidung
 ## Abschluss einer offenen Entscheidung
 
 Bei Klärung werden Ergebnis, Datum und Begründung unter einer neuen D-ID im [Entscheidungsprotokoll](decision-log.md) festgehalten. Der O-Eintrag erhält Status und Verweis; Abhängigkeiten, Anforderungen und betroffene Dokumente werden aktualisiert. Ein PR-Merge schließt offene Sachentscheidungen nicht automatisch.
+
+## Erkenntnisfortschreibung durch RES-001 (2026-12-03)
+
+Alle O01–O14 bleiben offen. Die folgenden Rechercheergebnisse bereiten Entscheidungen lediglich vor:
+
+| Entscheidung | Erkenntnis / Grenze | Weiterer Klärungsbedarf |
+| --- | --- | --- |
+| O01 – Zielgruppen | Sechs überlappende Situations-/Zielgruppenhypothesen; keine eigene Nutzererhebung | Bedarf und bestehende Ersatzlösung anhand konkreter Situationen prüfen; keine Priorisierung getroffen |
+| O02 – MVP | Kontextwahl ist bereits am Markt; POS04/POS05 nur Empfehlungen | Zusatznutzen, minimale Kriterien und mögliche Planübernahme fachlich abgrenzen |
+| O05 – Empfehlungs-/Interessenlogik | Profile/Feedback existieren bei Hobby Finder; persönliche Freude wird nicht aus Erledigung abgeleitet | Bedingungen, unbekannte Werte, Ausschlüsse und freiwillige Erfahrung getrennt definieren |
+| O10 – Monetarisierung | Kostenlose, werbliche, Freemium-, Abo- und Buchungsmodelle beobachtet | Betrieb/Pflege und Zahlungsbereitschaft unbekannt; keine Modellfreigabe |
+| O12 – Merge-Methode | Regulärer Merge-Commit nur für PR #2 in Arbeitsauftrag 002 autorisiert | Allgemeiner Projektstandard bleibt gesondert offen |
+
+Grundlagen: [Marktanalyse](../02-research/market-overview.md), [Problemprüfung](../02-research/problem-validation.md), [Zielgruppenhypothesen](../02-research/target-group-hypotheses.md), [Positionierungsoptionen](../02-research/product-positioning.md), [Empfehlungen R03–R06](decision-log.md). Keine Framework-, Architektur-, Lizenz- oder Hostingentscheidung getroffen.
