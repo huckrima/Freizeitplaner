@@ -60,9 +60,12 @@ CQ-001–010 betreffen Taxonomie, Eintrag pro Slot, Zufallswiederholung, explizi
 
 ## 12. Dateien
 
-15 neue Dokumente (14 Fachkonzeptdateien und dieser Bericht), 14 kontrolliert fortgeschriebene Dateien, insgesamt 29 geänderte Dateien bei 47 Repository-Dateien. Die Bestandsdateien außerhalb dieses Änderungssatzes bleiben erhalten.
+15 neue Dokumente (14 Fachkonzeptdateien und dieser Bericht), 17 kontrolliert fortgeschriebene Dateien, insgesamt 32 geänderte Dateien bei 47 Repository-Dateien. Die 15 übrigen Bestandsdateien bleiben erhalten. Zusätzlich wurden veraltete Offenstände in Projektauftrag, Produktvision und Projektorganisation an die ausdrücklichen Beschlüsse angeglichen.
 
 - `README.md` — aktualisiert.
+- `docs/01-initiation/product-vision.md` — aktualisiert.
+- `docs/01-initiation/project-charter.md` — aktualisiert.
+- `docs/01-initiation/project-organization.md` — aktualisiert.
 - `docs/01-initiation/roadmap.md` — aktualisiert.
 - `docs/03-requirements/acceptance-criteria.md` — aktualisiert.
 - `docs/03-requirements/constraint-requirements.md` — aktualisiert.
@@ -99,14 +102,19 @@ CQ-001–010 betreffen Taxonomie, Eintrag pro Slot, Zufallswiederholung, explizi
 - Erwartete vorherige main-Basis: `2e8f9f25bdacd370c39ec6c738a4122b5f60a9c5`.
 - Geprüfter PR-#6-Head: `e712311f18abb3408c30c3ebe3e8085ba09c7d2d`.
 - Neuer main / regulärer Merge: `24d73969a4d2fafea43cc08296b3227d4ba5e228`.
-- CON-001-Inhaltscommit und neuer PR: werden nach Anlage aus GitHub zurückgelesen und hier ergänzt.
-- Autor des neuen PR: noch nicht behauptet, Verifikation nach Anlage.
+- CON-001-Inhaltscommit: `dcc4aecc1e985208808a811e8d1c6b751fcef90c`.
+- Pull Request: [#8 – CON-001](https://github.com/huckrima/Freizeitplaner/pull/8), **offen, nicht gemergt, kein Entwurf**. Aus GitHub zurückgelesener tatsächlicher Autor: **huckrima**. Basis main mit obigem Merge-Commit; GitHub meldete am geprüften Inhaltsstand mergefähig/clean.
+- Der abschließende Nachweiscommit ergänzt diesen Bericht und die drei Initiierungsübersichten. Sein vollständiger SHA und der endgültig zurückgelesene PR-Head werden im PR-Protokoll und in der Abschlussrückmeldung ausgewiesen; der Bericht bettet seinen eigenen Commit-SHA nicht ein.
 
 ## 14. Dokument- und Repositoryprüfungen
 
-Die fachliche Trockenprüfung ist in Abschnitt 10 dokumentiert. Zusätzlich tatsächlich durchgeführt: 3.139 relative Datei-/Ankerverweise ohne fehlendes Ziel; eindeutige 59 FR, 20 NFR, 79 AC, 17 ENT, 26 BR, 30 RA, 70 TC und zehn CQ; vollständige zusätzliche Rückverfolgung aller 37 FR /18 NFR des C-Kerns; alle RA-/BR-Referenzen der Fälle gültig. Der C-Must-Satz stimmt exakt mit dem geprüften REQ-001-Satz überein. Alle 55 Musts sind R0–R3 zugeordnet; FR-005 in R2. Die Berichte 001–003 sind textgleich erhalten. Nur Markdown-Dateien wurden geändert. Vier Mermaid-Quellblöcke sind strukturell/fachlich geprüft; kein grafischer Rendernachweis.
+Die fachliche Trockenprüfung ist in Abschnitt 10 dokumentiert. Zusätzlich tatsächlich durchgeführt: 3.141 relative Datei-/Ankerverweise ohne fehlendes Ziel; eindeutige 59 FR, 20 NFR, 79 AC, 17 ENT, 26 BR, 30 RA, 70 TC und zehn CQ; vollständige zusätzliche Rückverfolgung aller 37 FR /18 NFR des C-Kerns; alle RA-/BR-Referenzen der Fälle gültig. Der C-Must-Satz stimmt exakt mit dem geprüften REQ-001-Satz überein. Alle 55 Musts sind R0–R3 zugeordnet; FR-005 in R2. Die Berichte 001–003 sind textgleich erhalten. Nur Markdown-Dateien wurden geändert. Vier Mermaid-Quellblöcke sind strukturell/fachlich geprüft; kein grafischer Rendernachweis.
 
-main und der neue Branch wurden unmittelbar vor Schreiben erneut mit dem verifizierten Merge-Commit abgeglichen. Der Remote-Commitvergleich und das vollständige Rücklesen des neuen Heads folgen vor Abschluss und werden unten nachgetragen.
+main und der neue Branch wurden unmittelbar vor Schreiben erneut mit dem verifizierten Merge-Commit abgeglichen. Am Inhaltscommit wurden **alle 29 damals geänderten Dateien vollständig aus GitHub zurückgelesen und textgleich verglichen**. Der Compare meldete genau diese 29 Dateien und einen Commit; der vollständige Baum hatte 47 Dateien, alle 18 damals unberührten Bestandsblobs waren identisch. Nach der Ergänzung der drei Initiierungsübersichten umfasst der endgültige Satz 32 Dateien. Alle 32 werden am abschließenden Head erneut vollständig gelesen; das Ergebnis wird danach im PR-Protokoll dokumentiert.
+
+Die Releaseprüfung wurde zusätzlich über alle Musts der internen Stufen durchgeführt: A=31 FR/NFR-Musts bis R1, B=43 bis R2, C=55 bis R3; keine verspätete Zuordnung. GitHub bestätigte PR #8 offen/unmerged und Autor huckrima, Issue #5 geschlossen, Issue #7 offen, Repository public/main mit unveränderten Rechten.
+
+Historische Berichte sind auch per Blob-ID unverändert: 001 `c2538d7872fca0b84a1472ebd47a84f665ada17b`, 002 `830fd3fee7e52ba27229b032f5ec26060c380ea8`, 003 `4902fd860181e05ba350d71ee8462ecd90715dfa`. Das sind Datei-Blob-IDs, keine zusätzlichen Commits.
 
 ## 15. Einschränkungen und Abweichungen
 
@@ -114,11 +122,34 @@ Die lokale Ausführungsumgebung fiel während der Bearbeitung aus. Fortsetzung e
 
 ## 16. Blocker und Abnahmestand
 
-Vor Abschluss sind Remote-Commit, PR-Anlage, Autorenprüfung und Rücklesen notwendig. Inhaltliche Detailentscheidungen bleiben bewusst zur Prüfung. Technische Entscheidungen und Qualitätsnachweise blockieren später gegebenenfalls Implementierung, nicht die fachliche Review dieses Pakets.
+PR #8 liegt zur Prüfung vor. Für die fachliche Bereitstellung besteht kein festgestellter Inhaltsblocker. Der abschließende Remote-Nachweis wird nach dem Nachweiscommit im PR-Protokoll bestätigt. Inhaltliche Detailentscheidungen bleiben bewusst zur Prüfung; technische Entscheidungen und Qualitätsnachweise sind vor einer späteren Implementierung gesondert zu klären.
+
+| Abnahmekriterium aus Auftrag 004 | Stand |
+| --- | --- |
+| REQ-001 kontrolliert übernommen | Erfüllt, PR #6 / Issue #5 verifiziert |
+| FR-005 vollständig korrigiert | Erfüllt, R2; Must-Sätze unverändert |
+| Produktentscheidungen nachvollziehbar | Erfüllt, D013–D021 und Teilentscheidungen |
+| MVP eindeutig abgegrenzt | Erfüllt, 37 FR /18 NFR; keine Should/Could-Erweiterung |
+| Fachliches Datenmodell vollständig beschrieben | Vorhanden, 17 Entitäten zur fachlichen Prüfung |
+| Aktivitäten-/Kategorienmodell konsistent | Fachlich abgeglichen; Taxonomie R12 zur Abnahme |
+| Empfehlungslogik nachvollziehbar | 26 BR und Entscheidungstabellen zur Abnahme |
+| Harte/weiche Bedingungen getrennt | Erfüllt im Konzept |
+| Unknown und Nulltreffer geregelt | Erfüllt im vorgeschlagenen Regelstand |
+| Planung und Zustände dokumentiert | Vorhanden, Detailregeln zur Abnahme |
+| Mindestens 30 Referenzaktivitäten | Erfüllt, 30 synthetische Fixtures |
+| Mindestens 40 Prüffälle | Erfüllt, 70 schriftliche Fälle |
+| Tatsächliche fachliche Trockenprüfung | Durchgeführt und dokumentiert; keine Softwaretests |
+| Offene Fragen sichtbar | Erfüllt, CQ-001–010 und O-Register |
+| Keine unbeauftragte technische Umsetzung | Erfüllt, nur Dokumentation |
+| Keine privaten Informationen | Nur abstrahierte/synthetische Inhalte; geprüfter Änderungssatz |
+| Keine unnötigen Kosten/Abhängigkeiten | Keine Dienste, Konten oder Bibliotheksinstallation |
+| Prüffähiger PR vorhanden | Erfüllt, #8 offen; endgültiges Rücklesen im PR-Protokoll |
+
+**Noch nicht erfolgt:** fachliche Abnahme der neuen Detailregeln durch den Projektinhaber. Sie wird durch Bereitstellung, Schreibzugriff oder technische Mergefähigkeit nicht ersetzt.
 
 ## 17. Abnahmeempfehlung
 
-Nach bestätigter Dokumentprüfung und Remote-Verifikation als vollständige Fachkonzeption zur Prüfung vorlegen. Neue Regeln nicht selbst freigeben. Änderungen am vorgeschlagenen Modell müssen auf BR-/TC-/FR-Bezüge zurückgeführt werden.
+Als vollständige Fachkonzeption zur fachlichen Prüfung bereitstellen; endgültige Remote-Verifikation im PR-Protokoll nachweisen. Neue Regeln nicht selbst freigeben. Änderungen am vorgeschlagenen Modell müssen auf BR-/TC-/FR-Bezüge zurückgeführt werden.
 
 ## 18. Empfehlung für Auftrag 005
 
