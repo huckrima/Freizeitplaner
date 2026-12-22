@@ -1,4 +1,6 @@
-# Offene fachliche Detailfragen
+# Fachliche Detailfragen
+
+> **Fortschreibung 22.12.2026:** Die zehn Konzeptvarianten wurden durch delegierte fachliche Prüfung angenommen. Der folgende Text dokumentiert die ursprüngliche Entscheidungsvorlage; maßgeblich für den aktuellen Annahme- und Restfragenstand ist [D022](../decisions/CON-001-acceptance-2026-12-22.md). Keine technische Freigabe.
 
 Stand: 2026-12-03 · CON-001 / Auftrag 004 · **Fachlicher Vorschlag zur Prüfung**, keine Implementierungsfreigabe.
 

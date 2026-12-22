@@ -93,3 +93,8 @@ R06 wurde durch Auftrag 003 aufgegriffen; historische Empfehlungen bleiben nachv
 | R13 | 2026-12-03 | Nach fachlicher Annahme P05 UX/UI mit Wireframes und interaktivem Prototyp gesondert beauftragen | Vorläufige Empfehlung, kein Start | Kernpfade, geschützte Zeit, Unknown und Konflikte bedienbar machen | Keine automatische Fortsetzung, keine Implementierungsfreigabe; offene Qualitätsfragen sichtbar halten | Vorschlag Work / KI-Unterstützung; huckrima entscheidet |
 
 R07/R08 wurden durch D014/D015 aufgegriffen, R09/R10 teilweise durch D016–D019. R11 wurde als Auftrag 004 erteilt. Historische Formulierungen „offen/nicht freigegeben“ oberhalb beziehen sich auf ihren damaligen Stand; neue Detailvorschläge sind weiterhin nicht freigegeben. Nachweise: [Bericht 004](../reports/004-functional-concept.md), [CQ-Register](../04-concept/open-concept-questions.md).
+
+
+## D022 – Fachliche Annahme CON-001 (22.12.2026)
+
+[R12 und CQ-001–010 gemäß delegierter Prüfung als Konzeptgrundlage angenommen](CON-001-acceptance-2026-12-22.md). PR #8 gemergt; Issue #7 abgeschlossen. Technische und UX-Restfragen bleiben offen. R13/P05 nicht automatisch beauftragt. Historische Einträge bleiben unverändert.

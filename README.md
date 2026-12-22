@@ -4,8 +4,8 @@
 
 Freizeitplaner ist ein Web-Anwendungsprojekt für persönliche Freizeitgestaltung, Interessenfindung und flexible Tages- und Wochenplanung. Aus Ideen sollen konkrete Aktivitäten werden, die zu den eigenen Möglichkeiten passen.
 
-**Status: Konzeptionsphase · P04 Fachkonzeption · CON-001 zur fachlichen Prüfung.**
-Es gibt noch keine Anwendung, Installation oder veröffentlichte Produktversion. REQ-001 wurde durch Auftrag 004 angenommen und PR #6 kontrolliert übernommen. Die neuen fachlichen Detailregeln dieses Pakets bleiben zur Abnahme; es besteht keine Implementierungsfreigabe.
+**Status: Konzeptionsphase · P04 Fachkonzeption angenommen · P05 UX/UI noch nicht beauftragt.**
+Es gibt noch keine Anwendung, Installation oder veröffentlichte Produktversion. REQ-001 wurde durch Auftrag 004 angenommen und PR #6 kontrolliert übernommen. CON-001 wurde nach delegierter fachlicher Prüfung als Konzeptgrundlage angenommen (PR #8, Issue #7 abgeschlossen). [Annahme und verbleibende Grenzen (D022)](docs/decisions/CON-001-acceptance-2026-12-22.md). Es besteht keine Implementierungsfreigabe.
 
 ## Die Produktidee
 
