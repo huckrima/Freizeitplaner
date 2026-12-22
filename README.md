@@ -2,62 +2,57 @@
 
 **Mehr erleben, statt Zeit totzuschlagen.**
 
-Freizeitplaner ist ein Web-Anwendungsprojekt für persönliche Freizeitgestaltung, Interessenfindung und flexible Tages- und Wochenplanung. Aus passenden Ideen sollen konkrete, im eigenen Alltag umsetzbare Aktivitäten werden.
+Freizeitplaner ist ein Web-Anwendungsprojekt für persönliche Freizeitgestaltung, Interessenfindung und flexible Tages- und Wochenplanung. Aus Ideen sollen konkrete Aktivitäten werden, die zu den eigenen Möglichkeiten passen.
 
-**Status: Konzeptionsphase · vorbereitende P03-Anforderungsanalyse · Arbeitsauftrag 003 zur Prüfung.**
-Es gibt noch keine Anwendung, Installation oder veröffentlichte Produktversion. Die folgenden Möglichkeiten beschreiben die Produktvision, keine bereits verfügbaren Funktionen. P01/M01 sind abgeschlossen. RES-001 wurde mit Arbeitsauftrag 003 als konzeptionelle Grundlage angenommen und PR #4 kontrolliert gemergt. M02 für endgültige Positionierung und Zielgruppenpriorisierung bleibt offen; die vorbereitende Anforderungsanalyse ist ausdrücklich erlaubt. Es besteht keine Implementierungsfreigabe.
+**Status: Konzeptionsphase · P04 Fachkonzeption · CON-001 zur fachlichen Prüfung.**
+Es gibt noch keine Anwendung, Installation oder veröffentlichte Produktversion. REQ-001 wurde durch Auftrag 004 angenommen und PR #6 kontrolliert übernommen. Die neuen fachlichen Detailregeln dieses Pakets bleiben zur Abnahme; es besteht keine Implementierungsfreigabe.
 
-## Die Idee
+## Die Produktidee
 
 | Bedürfnis | Geplante Unterstützung |
 | --- | --- |
-| Entdecken | Interessen erkunden und konkrete Aktivitäten aus einer Bibliothek auswählen. |
-| Gestalten | Tage und Wochen mit eigenen Zeitslots, wiederkehrenden Aktivitäten und bewusst freier Zeit zusammenstellen. |
-| Erleben | Spontan Vorschläge finden, die zu Zeit, Budget, Ausrüstung, Umgebung und persönlicher Energie passen. |
+| Entdecken | Persönliche Interessen erkunden und konkrete Freizeitideen finden. |
+| Erleben | Aktivitäten anhand verfügbarer Gesamtzeit, Budget, Ausrüstung und weiterer Voraussetzungen auswählen. |
+| Gestalten | Tage und Wochen mit eigenen Zeitslots manuell zusammenstellen und bewusst freie Zeit schützen. |
 
-Eine synthetische Beispielsituation: Eine Person hat 30 Minuten Zeit, möchte nichts ausgeben und drinnen bleiben. Die Anwendung soll Vorschläge auf diese Bedingungen eingrenzen und auf Wunsch zufällig aus den passenden Aktivitäten auswählen. Vorläufige Empfehlung R01: Gibt es keine Treffer, soll sie dies verständlich anzeigen und Änderungen an den Filtern anbieten; Bedingungen werden nicht stillschweigend übergangen.
+Primär sind spontane Freizeit ohne Ideen und flexible Tages-/Wochenplanung. Budget und Ausrüstung sind übergreifende Kontextmerkmale. Größere freie Tagesabschnitte, neue Interessen und mehr Abwechslung sind sekundäre Situationen. Die Positionierung verbindet POS04 und POS05; sie ist eine Produktentscheidung, keine empirisch bestätigte Marktlücke.
+
+Eine synthetische Beispielsituation: Eine Person hat 45 Minuten Zeit, möchte nichts ausgeben und drinnen bleiben. Die geplante Anwendung soll passende Ideen verständlich eingrenzen und auf Wunsch zufällig aus den geklärten passenden Aktivitäten auswählen. Unbekannte Voraussetzungen gelten nicht als erfüllt; harte Grenzen werden nicht unbemerkt gelockert.
+
+## Freigegebener fachlicher MVP-Umfang
+
+Die begrenzte Variante C umfasst genau **37 funktionale und 18 nichtfunktionale Must-haves** des angenommenen REQ-001-Stands. A und B sind vorbereitende Entwicklungsstufen. Favoriten gehören zu B/C und sind R2 zugeordnet. Should-/Could-haves erweitern den MVP nur nach ausdrücklicher Freigabe.
+
+Zum Kern gehören konkrete Aktivitäten, einfache Kontextwahl, persönliche Basisinteressen/Voraussetzungen, eigene Aktivitäten und eine begrenzte manuelle Wochenplanung. Serien, automatische Vollplanung, komplexe KI-Personalisierung, Wetter-/Kalenderintegrationen und das spätere Erfahrungsprofil gehören nicht automatisch dazu.
 
 ## Leitlinien
 
-Freizeit braucht weder Leistungsbewertung noch tägliche Nutzung. Selbstbestimmung, realistische Vorschläge, Datenschutz und barrierearme Bedienung stehen im Mittelpunkt. Lokale Datenspeicherung ist für die erste Entwicklungsstufe bevorzugt. Responsive Nutzung auf Desktop, Tablet und Smartphone gehört zur Zielsetzung.
+Freizeit braucht weder Leistungsbewertung noch tägliche Nutzung. Selbstbestimmung, realistische Vorschläge, Datenschutz und barrierearme Bedienung stehen im Mittelpunkt. Die erste Stufe soll möglichst lokal und ohne unnötige Drittanbieter oder laufende Kosten nutzbar sein. Responsive Nutzung auf Desktop, Tablet und Smartphone gehört zur Qualitätsgrundlage; Nachweise sind erst später zu erbringen.
 
-Technologie, MVP-Umfang, Lizenz, Monetarisierung und Veröffentlichung sind offen. Dieser Arbeitsauftrag richtet keine Dienste ein und installiert keine Abhängigkeiten.
+Technologie, Architektur, konkretes Speicher-/Austauschformat, Lizenz, Monetarisierung und Veröffentlichung bleiben offen.
 
-## Projektdokumentation
+## Dokumentation und Projektstand
 
-| Dokument | Inhalt |
+| Bereich | Einstieg |
 | --- | --- |
-| [Projektauftrag](docs/01-initiation/project-charter.md) | Ziele, Umfang, Grenzen und Stakeholder |
-| [Produktvision](docs/01-initiation/product-vision.md) | Problem, geplante Funktionen und Grundsätze |
-| [Roadmap](docs/01-initiation/roadmap.md) | Phasen, Ergebnisse und Abnahmepunkte |
-| [Projektorganisation](docs/01-initiation/project-organization.md) | Rollen, Arbeitsweise und Freigabe |
-| [Entscheidungsprotokoll](docs/decisions/decision-log.md) | Verbindliche Vorgaben und Empfehlungen |
-| [Offene Entscheidungen](docs/decisions/open-decisions.md) | Noch zu klärende Fragen |
-| [Beitragsworkflow](CONTRIBUTING.md) | Issue, Branch, Prüfung und Pull Request |
-| [Bericht 001](docs/reports/001-initiation.md) | Ausgangszustand und Umsetzung der Initiierung |
+| Initiierung | [Projektauftrag](docs/01-initiation/project-charter.md), [Vision](docs/01-initiation/product-vision.md), [Roadmap](docs/01-initiation/roadmap.md), [Organisation](docs/01-initiation/project-organization.md) |
+| Forschung | [Marktübersicht](docs/02-research/market-overview.md), [16 Wettbewerber](docs/02-research/competitor-analysis.md), [Matrix](docs/02-research/feature-matrix.md), [Quellen](docs/02-research/sources.md) |
+| Anforderungen | [59 FR](docs/03-requirements/functional-requirements.md), [20 NFR](docs/03-requirements/non-functional-requirements.md), [21 synthetische Szenarien](docs/03-requirements/use-cases.md), [79 zukünftige Akzeptanzkriterien](docs/03-requirements/acceptance-criteria.md) |
+| Umfang / Nachverfolgung | [MVP-Varianten](docs/03-requirements/mvp-options.md), [Backlog](docs/03-requirements/product-backlog.md), [Traceability](docs/03-requirements/traceability-matrix.md) |
+| Beschlüsse | [Entscheidungsprotokoll](docs/decisions/decision-log.md), [offene und teilweise entschiedene Fragen](docs/decisions/open-decisions.md) |
+| Historische Nachweise | [Bericht 001](docs/reports/001-initiation.md), [002](docs/reports/002-market-research.md), [003](docs/reports/003-product-requirements.md) |
+| Aktuelles Arbeitspaket | [Bericht 004](docs/reports/004-functional-concept.md), [Issue #7](https://github.com/huckrima/Freizeitplaner/issues/7) |
 
-## Marktanalyse und Forschungsstand
+M01 ist abgeschlossen, M02 konzeptionell angenommen und M03 im ausdrücklich entschiedenen fachlichen Umfang angenommen. Qualitätsmessgrößen bleiben offen. M04 und spätere Entwicklungsfreigaben sind noch nicht angenommen.
 
-Die [Marktübersicht](docs/02-research/market-overview.md) und [Vergleichsmatrix](docs/02-research/feature-matrix.md) untersuchen 16 veröffentlichte Produkte. Vorhandene Kontextfilter, Hobbyprofile und flexible Planer zeigen deutliche Überschneidungen; eine Marktlücke oder Nachfrage nach ihrer Kombination ist nicht nachgewiesen.
+## Fachkonzept zur Prüfung
 
-[Methodik](docs/02-research/research-methodology.md) · [Wettbewerber](docs/02-research/competitor-analysis.md) · [Problemprüfung](docs/02-research/problem-validation.md) · [Zielgruppenhypothesen](docs/02-research/target-group-hypotheses.md) · [Positionierungen](docs/02-research/product-positioning.md) · [SWOT](docs/02-research/swot-analysis.md) · [Quellen](docs/02-research/sources.md) · [Bericht 002](docs/reports/002-market-research.md).
+[Domänenmodell mit 17 Entitäten](docs/04-concept/domain-model.md) · [Glossar](docs/04-concept/domain-glossary.md) · [Aktivitätsmodell](docs/04-concept/activity-model.md) · [Kategorien](docs/04-concept/category-system.md) · [Interessen und Präferenzen](docs/04-concept/interest-and-preference-model.md) · [26 Fachregeln](docs/04-concept/recommendation-rules.md) · [Entscheidungstabellen](docs/04-concept/constraint-decision-tables.md) · [Planung](docs/04-concept/planning-model.md) · [Zustände](docs/04-concept/planning-state-model.md) · [Geltungsbereiche](docs/04-concept/context-and-scope-rules.md) · [Datenlebenszyklus](docs/04-concept/data-lifecycle.md).
 
-Positionierung, Zielgruppenpriorität und MVP bleiben offen. Historische Initiierungsunterlagen beschreiben ihren damaligen Stand; der [Bericht 001](docs/reports/001-initiation.md) bleibt unverändert.
+Die fachliche Trockenprüfung verwendet [30 synthetische Referenzaktivitäten](docs/04-concept/reference-activities.md) und [70 schriftlich nachvollzogene Prüffälle](docs/04-concept/functional-test-cases.md). Es wurden keine Softwaretests ausgeführt. [Zehn offene Detailfragen](docs/04-concept/open-concept-questions.md) kennzeichnen vorgeschlagene Festlegungen und fehlende Evidenz.
 
-## Anforderungsstand
+## Mitarbeit und Lizenzstatus
 
-REQ-001 enthält 21 synthetische [Nutzungsszenarien](docs/03-requirements/use-cases.md), 59 [funktionale](docs/03-requirements/functional-requirements.md) und 20 [nichtfunktionale Anforderungen](docs/03-requirements/non-functional-requirements.md) sowie 79 zukünftige [Akzeptanzkriterien](docs/03-requirements/acceptance-criteria.md). Keine davon ist als bestandener Softwaretest zu verstehen.
+Änderungen werden über Issue, Branch und Pull Request geprüft. Die fachliche Freigabe liegt bei **huckrima**. Siehe [CONTRIBUTING.md](CONTRIBUTING.md), [Aufgabenvorlage](.github/ISSUE_TEMPLATE/task.md) und [PR-Vorlage](.github/pull_request_template.md).
 
-[Situations-/Zielgruppenempfehlung](docs/03-requirements/target-group-recommendation.md) · [Bedingungen und Präferenzen](docs/03-requirements/constraint-requirements.md) · [Drei MVP-Varianten](docs/03-requirements/mvp-options.md) · [Backlog und Releasevorschläge](docs/03-requirements/product-backlog.md) · [Rückverfolgbarkeit](docs/03-requirements/traceability-matrix.md) · [Entscheidungsvorlagen](docs/03-requirements/decision-proposals.md) · [Bericht 003](docs/reports/003-product-requirements.md).
-
-Empfehlung zur Prüfung: Variante C mit stark begrenzter manueller Tages-/Wochenstruktur zusätzlich zur kontextbezogenen Wahl. Der feste vorgeschlagene Kern umfasst 37 FR und 18 NFR; er ist nicht freigegeben. Die abschließende Zielgruppen-, Positionierungs- und MVP-Entscheidung liegt beim Projektinhaber. Historische Berichte bleiben unverändert.
-
-## Mitarbeit
-
-Änderungen beginnen mit einem abgegrenzten Issue und werden über einen Pull Request geprüft. Die fachliche Freigabe liegt bei **huckrima**. Siehe [CONTRIBUTING.md](CONTRIBUTING.md), [Aufgabenvorlage](.github/ISSUE_TEMPLATE/task.md) und [PR-Vorlage](.github/pull_request_template.md).
-
-Das Repository ist öffentlich. Beispiele sind abstrahiert oder synthetisch; private Lebensumstände und sensible Daten gehören nicht in Dateien, Issues oder Pull Requests.
-
-## Lizenzstatus
-
-Es wurde noch keine Softwarelizenz vergeben. Die öffentliche Sichtbarkeit ist keine projektseitige Freigabe unter einer Open-Source-Lizenz. Die Lizenzentscheidung erfolgt gesondert durch den Projektinhaber.
+Das Repository ist öffentlich. Beispiele sind abstrahiert oder synthetisch; private und sensible Informationen gehören nicht in Dateien, Issues oder Pull Requests. Es wurde noch keine Softwarelizenz vergeben. Die öffentliche Sichtbarkeit ist keine projektseitige Freigabe unter einer Open-Source-Lizenz.

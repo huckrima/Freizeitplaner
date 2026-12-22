@@ -1,6 +1,6 @@
 # Produktvision
 
-Stand: 2026-12-03 · Konzeptentwurf aus Arbeitsauftrag 001.
+Stand: 2026-12-03 · Produktvision aus Auftrag 001; Produktbeschlüsse aus Auftrag 004 fortgeschrieben. Keine empirische Validierung.
 
 ## Problemstellung
 
@@ -22,7 +22,7 @@ Freizeit darf zweckfrei sein. Erholung, Unterhaltung und Genuss sind gleichberec
 
 ## Vorgesehene Funktionsbereiche
 
-Alle folgenden Funktionen sind Teil des Zukunftsbilds. Es gibt noch keine Umsetzung oder freigegebene MVP-Auswahl.
+Alle folgenden Funktionen sind Teil des Zukunftsbilds. Es gibt noch keine Umsetzung. Auftrag 004 hat den begrenzten C-MVP mit 37 FR und 18 NFR Must-have gewählt; übrige Zukunftsfunktionen sind damit nicht automatisch freigegeben.
 
 ### Aktivitätenbibliothek
 
@@ -92,4 +92,4 @@ Die folgende Wiedergabe der Vorgaben des Projektinhabers ist verbindliche Grundl
 
 ## Noch nicht entschieden
 
-Zielgruppen und belegte Bedürfnisse, MVP-Umfang, technische Plattformdetails, Datenmodell, Speicherung/Synchronisierung, Empfehlungssystem, Datenquellen, Lizenz, Monetarisierung und Veröffentlichungsstrategie sind offen. Sie stehen im [Register offener Entscheidungen](../decisions/open-decisions.md). Eine Technologiewahl lässt sich aus dieser Vision nicht ableiten.
+O01 ist als situationsbezogene Zielgruppenpriorität und POS04/POS05-Verbindung entschieden, O02 als begrenzter C-MVP. Belegte Nachfrage und Produktnutzen bleiben empirisch ungeprüft. O05/O06/O08/O14 sind in ihren Grundsätzen teilweise entschieden; neue Fachmodell-/Regeldetails stehen in CON-001 zur Abnahme. Technische Plattform, Speicher-/Austauschformat, externe Datenquellen, Lizenz, Monetarisierung und Veröffentlichung bleiben offen. Maßgeblich ist das [Entscheidungsregister](../decisions/open-decisions.md). Eine Technologiewahl oder Implementierungsfreigabe folgt aus dieser Vision nicht.

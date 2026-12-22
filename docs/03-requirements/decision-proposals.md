@@ -1,15 +1,15 @@
 # Entscheidungsvorlagen
 
-Stand: 2026-12-03 · REQ-001 · Übergang P02 → P03 · **Entwurf zur fachlichen Prüfung, keine Implementierungsfreigabe.**
+Stand: 2026-12-03 · REQ-001 nach Auftrag 004: fachliche Anforderungsbasis angenommen, MVP C (37 FR / 18 NFR) freigegeben. Neue P04-Detailregeln bleiben zur Prüfung; keine Implementierungsfreigabe.
 
-Alle sechs Vorlagen sind **offen**, die Empfehlungen nicht angenommen. Entscheider ist huckrima. Die Annahme von RES-001 als Recherchegrundlage entscheidet weder O01/O02 noch die Positionierung. M02 zu finaler Positionierung/Zielgruppenpriorität bleibt offen; die vorbereitende P03-Arbeit ist ausdrücklich autorisiert.
+Aktueller Stand nach Auftrag 004: DP-O01 und DP-O02 sind entschieden. DP-O05/DP-O06/DP-O08/DP-O14 sind in ihren Grundsätzen teilweise entschieden; die nachfolgenden ursprünglichen Optionen bleiben als Entscheidungsgrundlage nachvollziehbar, neue P04-Detailregeln sind nicht automatisch angenommen. Entscheider ist huckrima. Die frühere Annahme von RES-001 war keine Positionierungsentscheidung; die ausdrücklichen Beschlüsse des Auftrags 004 entscheiden nun O01/O02. M02 ist konzeptionell angenommen; M03 ist für Anforderungsbasis und MVP-Scope unter Erhalt offener technischer/qualitativer Konkretisierung angenommen. Keine Implementierungsfreigabe.
 
 ## DP-O01
 
 | Feld | Inhalt |
 | --- | --- |
 | Entscheidungsfrage | Welche Nutzungssituationen sind primär, welche sekundär? |
-| Status | Offen; Vorlage zur Entscheidung, keine Freigabe |
+| Status | Entschieden durch Auftrag 004; keine empirische Validierung/Implementierungsfreigabe |
 | Entscheidungsträger | huckrima |
 
 | Option | Vorteil | Nachteil / Risiko |
@@ -22,7 +22,7 @@ Alle sechs Vorlagen sind **offen**, die Empfehlungen nicht angenommen. Entscheid
 | --- | --- |
 | Empfehlung | Dritte Option als R07 empfehlen. Interessen entdecken bleibt langfristig zentral, der fortgeschrittene Profilpfad wird nur zeitlich zurückgestellt. |
 | Begründung | Der Auftrag nennt spontane Wahl und flexible Wochenstruktur ausdrücklich; situationsbezogene Anforderungen sind überprüfbarer als erfundene Demografie. |
-| Auswirkungen | O01 würde erst durch eine ausdrückliche Annahme der Priorisierung entschieden. M02 bleibt bis dahin für diesen Teil offen. Szenarien und Varianten müssen nach Auswahl entsprechend fortgeschrieben werden. |
+| Auswirkungen | O01 ist durch D014 entschieden: Z01/Z06 primär, Budget/Ausrüstung übergreifender Kontext, Z02/Z04/Z05 sekundär, POS04+POS05. M02 ist konzeptionell angenommen; empirische Evidenz bleibt offen. |
 | Noch fehlende Evidenz | Häufigkeit der Situationen, Nutzung vorhandener Ersatzlösungen, akzeptabler Eingabeaufwand und tatsächlicher Kombinationsnutzen sind nicht empirisch geprüft. |
 
 ## DP-O02
@@ -30,7 +30,7 @@ Alle sechs Vorlagen sind **offen**, die Empfehlungen nicht angenommen. Entscheid
 | Feld | Inhalt |
 | --- | --- |
 | Entscheidungsfrage | Welche erste Version wird freigegeben und welche Anforderungen gehören dazu? |
-| Status | Offen; Vorlage zur Entscheidung, keine Freigabe |
+| Status | Entschieden durch Auftrag 004; keine empirische Validierung/Implementierungsfreigabe |
 | Entscheidungsträger | huckrima |
 
 | Option | Vorteil | Nachteil / Risiko |
@@ -43,7 +43,7 @@ Alle sechs Vorlagen sind **offen**, die Empfehlungen nicht angenommen. Entscheid
 | --- | --- |
 | Empfehlung | C in den Grenzen von mvp-options.md als R08 empfehlen. Should/Could bleiben außerhalb des festen Kerns, bis sie ausdrücklich aufgenommen werden. |
 | Begründung | C bildet die im Auftrag bevorzugte Verbindung POS04/POS05 ab; direkte eigene Planung verhindert die Reduktion auf ein Roulette. |
-| Auswirkungen | Erst ausdrückliche Auswahl setzt einen MVP-Scope. Vor Implementierung sind Fachkonzeption, UX und Architektur in ihren Aufträgen nötig. Anforderungen dürfen nicht aus einem Dokumentationsmerge als implementierungsfreigegeben gelten. |
+| Auswirkungen | D015 setzt den C-Scope mit 37 FR und 18 NFR Must, einschließlich FR-005 in R2; A/B sind vorbereitende Stufen. Vor Implementierung sind Fachkonzeption, UX und Architektur in ihren Aufträgen nötig. Anforderungen dürfen nicht aus einem Dokumentationsmerge als implementierungsfreigegeben gelten. |
 | Noch fehlende Evidenz | Tatsächlicher Nutzwert gegenüber Kalender plus Liste, Pflegeumfang und spätere technische Tragfähigkeit sind offen; keine Stunden- oder Kostenschätzung liegt vor. |
 
 ## DP-O05
@@ -51,7 +51,7 @@ Alle sechs Vorlagen sind **offen**, die Empfehlungen nicht angenommen. Entscheid
 | Feld | Inhalt |
 | --- | --- |
 | Entscheidungsfrage | Wie werden Interessen, zwingende Bedingungen und persönliche Vorlieben zunächst verwendet? |
-| Status | Offen; Vorlage zur Entscheidung, keine Freigabe |
+| Status | Teilentschieden durch Auftrag 004; Grundsätze angenommen, neue Detailausgestaltung zur Prüfung |
 | Entscheidungsträger | huckrima |
 
 | Option | Vorteil | Nachteil / Risiko |
@@ -64,7 +64,7 @@ Alle sechs Vorlagen sind **offen**, die Empfehlungen nicht angenommen. Entscheid
 | --- | --- |
 | Empfehlung | Zweite Option als R09 empfehlen; keine Punktgewichte oder Lernlogik freigeben. Erwartete Freude, Ergebnisinteresse und Durchführung getrennt halten. |
 | Begründung | Der Auftrag untersagt heimliches Lockern und verlangt veränderbare geeignete Vorgaben. Die vollständige Bewertung bleibt P04. |
-| Auswirkungen | Modi, unbekannte Werte und Zielkontextprüfung müssen fachlich präzisiert werden; Erfahrungen bleiben optionales späteres Inkrement. O05 bleibt bis ausdrücklicher Entscheidung offen. |
+| Auswirkungen | Modi, unbekannte Werte und Zielkontextprüfung müssen fachlich präzisiert werden; Erfahrungen bleiben optionales späteres Inkrement. D016 entscheidet die Grundsätze; detaillierte Regel-/Zufalls-/Scope-Ausgestaltung bleibt offen. |
 | Noch fehlende Evidenz | Verständlichkeit der drei Zustände, Umgang mit weichen Abweichungen und Nutzwert differenzierter Interessenangaben ungeprüft. |
 
 ## DP-O06
@@ -72,7 +72,7 @@ Alle sechs Vorlagen sind **offen**, die Empfehlungen nicht angenommen. Entscheid
 | Feld | Inhalt |
 | --- | --- |
 | Entscheidungsfrage | Welche Aktivitätsmerkmale und Planungsregeln gelten im begrenzten Umfang? |
-| Status | Offen; Vorlage zur Entscheidung, keine Freigabe |
+| Status | Teilentschieden durch Auftrag 004; Grundsätze angenommen, neue Detailausgestaltung zur Prüfung |
 | Entscheidungsträger | huckrima |
 
 | Option | Vorteil | Nachteil / Risiko |
@@ -93,7 +93,7 @@ Alle sechs Vorlagen sind **offen**, die Empfehlungen nicht angenommen. Entscheid
 | Feld | Inhalt |
 | --- | --- |
 | Entscheidungsfrage | Welche Qualitätskriterien und offenen Messgrenzen werden als künftige Abnahmebasis angenommen? |
-| Status | Offen; Vorlage zur Entscheidung, keine Freigabe |
+| Status | Teilentschieden durch Auftrag 004; Grundsätze angenommen, neue Detailausgestaltung zur Prüfung |
 | Entscheidungsträger | huckrima |
 
 | Option | Vorteil | Nachteil / Risiko |
@@ -114,7 +114,7 @@ Alle sechs Vorlagen sind **offen**, die Empfehlungen nicht angenommen. Entscheid
 | Feld | Inhalt |
 | --- | --- |
 | Entscheidungsfrage | Wie werden Nulltreffer, widersprüchliche Angaben und ungeklärte Voraussetzungen dargestellt? |
-| Status | Offen; Vorlage zur Entscheidung, keine Freigabe |
+| Status | Teilentschieden durch Auftrag 004; Grundsätze angenommen, neue Detailausgestaltung zur Prüfung |
 | Entscheidungsträger | huckrima |
 
 | Option | Vorteil | Nachteil / Risiko |
@@ -133,4 +133,8 @@ Alle sechs Vorlagen sind **offen**, die Empfehlungen nicht angenommen. Entscheid
 
 Eine spätere Entscheidung braucht explizite Frage/Option, Datum, Entscheidungsträger, Begründung und geprüften Stand. Erst dann wird sie als neue D-ID im [Entscheidungsprotokoll](../decisions/decision-log.md) geführt; die O-ID erhält einen Verweis. Die bloße Annahme oder der Merge dieses Anforderungspakets darf keine ungeklärte Option automatisch freigeben.
 
-R11 für den nächsten Auftrag: Nach Entscheidungen über Zielgruppe/Positionierung, MVP-Scope und fachliche Ausgangsregeln P04 – Fachkonzeption beauftragen: Begriffe, Pflichtmerkmale, Kontext-/Slot-/Konfliktregeln, Unbekanntes und Import-/Export-Semantik vertiefen. Offene Qualitäts- und Datenfragen sichtbar erhalten. Falls diese Entscheidungen zunächst ausstehen, soll der nächste Auftrag zuerst genau diese Vorlagen abschließen. Keine Implementierung und kein automatischer Start von Arbeitsauftrag 004.
+R11 wurde durch den ausdrücklichen Auftrag 004 aufgegriffen. Die neue P04-Ausarbeitung liegt zur Prüfung vor; offene Qualitäts- und Datenfragen bleiben sichtbar. Kein automatischer Beginn von Auftrag 005 und keine Implementierungsfreigabe.
+
+## Beschlussfortschreibung aus Auftrag 004
+
+D014: O01, primär Z01/Z06 mit Budget/Ausrüstung als übergreifendem Kontext; sekundär Z02/Z04/Z05, Positionierung POS04+POS05, Interessenfindung langfristig zentral. D015: O02, C=37 FR/18 NFR, A/B interne Stufen, FR-005 nach R2. D016/D017/D018/D019: Grundsätze O05/O06/O08/O14 angenommen; die verbleibenden Regeln/Messgrößen stehen weiterhin zur Prüfung. Frühere Formulierungen unter Empfehlung/Auswirkungen beschreiben den REQ-001-Vorschlag, nicht den aktuellen vollständigen Entscheidungsstatus. Siehe aktuelles Entscheidungsregister.

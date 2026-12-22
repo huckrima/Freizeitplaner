@@ -1,8 +1,8 @@
 # Vorläufiger Product Backlog und Releasefolge
 
-Stand: 2026-12-03 · REQ-001 · Übergang P02 → P03 · **Entwurf zur fachlichen Prüfung, keine Implementierungsfreigabe.**
+Stand: 2026-12-03 · REQ-001 nach Auftrag 004: fachliche Anforderungsbasis angenommen, MVP C (37 FR / 18 NFR) freigegeben. Neue P04-Detailregeln bleiben zur Prüfung; keine Implementierungsfreigabe.
 
-**Vision-MoSCoW ist getrennt von A/B/C-MoSCoW.** Must have/Should have/Could have/Won’t have beziehen sich auf die jeweilige betrachtete Variante. Sie sind Priorisierungsvorschläge, keine angenommenen Produktentscheidungen. Die vorgeschlagene erste Version C umfasst nur ihre Must haves. Should/Could werden erst nach ausdrücklicher Aufnahme Teil einer Version. Won’t have bedeutet hier „nicht in dieser Version“, nicht „aus der Vision gestrichen“.
+**Vision-MoSCoW ist getrennt von A/B/C-MoSCoW.** Must have/Should have/Could have/Won’t have beziehen sich auf die jeweilige betrachtete Variante. Auftrag 004 hat C mit exakt 37 FR und 18 NFR als angestrebten MVP freigegeben. A/B dienen als vorbereitende Entwicklungsstufen; die langfristige Vision und übrige Prioritäten erweitern den Scope nicht. C umfasst nur seine Must haves. Should/Could werden erst nach ausdrücklicher Aufnahme Teil einer Version. Won’t have bedeutet hier „nicht in dieser Version“, nicht „aus der Vision gestrichen“.
 
 Abhängigkeiten und Status stehen im jeweiligen Katalog; Kriterien zentral im Akzeptanzdokument. Die folgende Reihenfolge ist fachlich, keine Aufwandsschätzung oder verbindlicher Terminplan.
 
@@ -12,9 +12,9 @@ Abhängigkeiten und Status stehen im jeweiligen Katalog; Kriterien zentral im Ak
 | --- | --- | --- | --- |
 | R0 | Bibliothek/Kategorien/Details und Qualitätsbasis | Kleine nachvollziehbare Inhaltsbasis, zugängliche Grundabläufe | Keine vollständige Bibliothek, keine behauptete fertige Software |
 | R1 | Kontext, harte Grenzen, passende Liste, Zufall und Nulltreffer | Grundauswahl mit Kriterien für Unbekanntes und Erklärungen | A nur Referenz-/Zwischenstand, keine endgültige Produktreduktion |
-| R2 | Basisinteressen, eigene Ideen/Voraussetzungen, Ausschlüsse, Speicherung/Export/Import/Löschen | Persönlicher nutzbarer Zwischenumfang B | Datenformat/Technik erst nach Freigabe, nicht in REQ-001 festgelegt |
+| R2 | Basisinteressen, eigene Ideen/Voraussetzungen, Favoriten, Ausschlüsse, Speicherung/Export/Import/Löschen | Persönlicher nutzbarer Zwischenumfang B | Datenformat/Technik erst nach Freigabe, nicht in REQ-001 festgelegt |
 | R3 | Einfache Woche/Slots, manuelle Übernahme und direkte Planung, freie Zeit | Begrenzter C-Kern mit Zeitkonfliktkriterien | Keine Wiederholungs-/Kalenderautomatik oder allgemeine Aufgabenverwaltung |
-| R4 | Geprüfte Ergänzungen: Suche/Favoriten, Energie/Begleitung, Kontext, Serien, eigene Kategorien | Nur einzeln freigegebene Erweiterungen nach Nutzwertprüfung | Should/Could gehören nicht pauschal in C |
+| R4 | Geprüfte Ergänzungen: Suche, Energie/Begleitung, Kontext, Serien, eigene Kategorien | Nur einzeln freigegebene Erweiterungen nach Nutzwertprüfung | Should/Could gehören nicht pauschal in C |
 | R5 | Differenziertes Interessen- und freiwilliges Erfahrungsprofil | Getrennte Erwartung/Erfahrung, opt-in Berücksichtigung | Kein Diagnose-/Leistungsmodell oder Wirkungsversprechen |
 | R6 | Spätere Integrationen, falls fachlich begründet | Gesonderte Anforderungen, Daten-/Kosten-/Lizenzprüfung nötig | Keine API/Hosting/Technikentscheidung hier; kein Implementierungsauftrag |
 
@@ -28,7 +28,7 @@ R0–R6 sind Arbeitsbezeichnungen möglicher Inkremente und keine existierenden 
 | [FR-002](functional-requirements.md#fr-002) Kategorien und Mehrfachzuordnung | Must have | Must have | Must have | Must have | R0 | [AC-FR-002](acceptance-criteria.md#ac-fr-002) |
 | [FR-003](functional-requirements.md#fr-003) Suche und Kategorienfilter | Should have | Should have | Should have | Should have | R4 | [AC-FR-003](acceptance-criteria.md#ac-fr-003) |
 | [FR-004](functional-requirements.md#fr-004) Eigene Aktivitäten erstellen, bearbeiten und löschen | Must have | Won't have in der betrachteten Version | Must have | Must have | R2 | [AC-FR-004](acceptance-criteria.md#ac-fr-004) |
-| [FR-005](functional-requirements.md#fr-005) Favoriten | Should have | Won't have in der betrachteten Version | Must have | Must have | R4 | [AC-FR-005](acceptance-criteria.md#ac-fr-005) |
+| [FR-005](functional-requirements.md#fr-005) Favoriten | Should have | Won't have in der betrachteten Version | Must have | Must have | R2 | [AC-FR-005](acceptance-criteria.md#ac-fr-005) |
 | [FR-006](functional-requirements.md#fr-006) Aktivitäten ausschließen | Must have | Won't have in der betrachteten Version | Must have | Must have | R2 | [AC-FR-006](acceptance-criteria.md#ac-fr-006) |
 | [FR-007](functional-requirements.md#fr-007) Aktivitätsdetails und Voraussetzungen | Must have | Must have | Must have | Must have | R0 | [AC-FR-007](acceptance-criteria.md#ac-fr-007) |
 | [FR-008](functional-requirements.md#fr-008) Persönliche Interessen auswählen | Must have | Won't have in der betrachteten Version | Must have | Must have | R2 | [AC-FR-008](acceptance-criteria.md#ac-fr-008) |
@@ -111,4 +111,8 @@ R0–R6 sind Arbeitsbezeichnungen möglicher Inkremente und keine existierenden 
 
 ## Bereits bekannte Abnahmevoraussetzungen
 
-Der Kern ist erst nach fachlicher Auswahl und geklärten Regeln umsetzbar; aktuell ist jede FR/NFR Entwurf bzw. NFR-014 offen. Import erfordert ein gesondert festzulegendes Austauschformat, Planen die Zielkontext-/Intervallregeln. Erweiterte Kontext- und Erfahrungsfunktionen werden nicht als versteckte Abhängigkeiten des C-Kerns vorausgesetzt. Daten- und Qualitätsfragen bleiben vor betroffenen Abnahmen zu entscheiden.
+Der Kern ist erst nach fachlicher Auswahl und geklärten Regeln umsetzbar; die fachliche Basis und C-Zugehörigkeit sind angenommen, die neue P04-Ausgestaltung sowie technische/qualitative Detailfragen bleiben offen. Import erfordert ein gesondert festzulegendes Austauschformat, Planen die Zielkontext-/Intervallregeln. Erweiterte Kontext- und Erfahrungsfunktionen werden nicht als versteckte Abhängigkeiten des C-Kerns vorausgesetzt. Daten- und Qualitätsfragen bleiben vor betroffenen Abnahmen zu entscheiden.
+
+## Nacharbeit aus Auftrag 004
+
+FR-005 gehört als B/C-Must-have zu R2, nicht R4. Alle 55 C-Must-have-Anforderungen wurden auf eine Einordnung bis einschließlich R3 geprüft: weiterer verspäteter Must-have-Eintrag nicht gefunden. Scope unverändert 37 FR / 18 NFR; R0–R3 sind interne Stufen, keine bereits implementierten Releases.

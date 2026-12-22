@@ -1,8 +1,8 @@
 # Nichtfunktionale Anforderungen
 
-Stand: 2026-12-03 · REQ-001 · Übergang P02 → P03 · **Entwurf zur fachlichen Prüfung, keine Implementierungsfreigabe.**
+Stand: 2026-12-03 · REQ-001 nach Auftrag 004: fachliche Anforderungsbasis angenommen, MVP C (37 FR / 18 NFR) freigegeben. Neue P04-Detailregeln bleiben zur Prüfung; keine Implementierungsfreigabe.
 
-Alle Kriterien sind Vorschläge. Es wurde weder eine Anwendung geprüft noch Geschwindigkeit, Barrierefreiheit oder Zuverlässigkeit gemessen. Der Umfang gilt jeweils nur für die in der betrachteten Variante freigegebenen Funktionen. Unnötige technische Festlegungen werden vermieden; O08 muss Qualitätsumfang und offene Messgrenzen vor Implementierungsabnahme entscheiden.
+Die 20 NFR sind mit Auftrag 004 als fachliche Qualitätsgrundlage angenommen; 18 C-Must-haves gelten für den MVP. Messgrößen, Referenzgeräte/Browserziele und vollständige Prüfstrategie bleiben zu konkretisieren. Es wurde weder eine Anwendung geprüft noch Geschwindigkeit, Barrierefreiheit oder Zuverlässigkeit gemessen. Der Umfang gilt jeweils nur für die in der betrachteten Variante freigegebenen Funktionen. Unnötige technische Festlegungen werden vermieden; O08 muss Qualitätsumfang und offene Messgrenzen vor Implementierungsabnahme entscheiden.
 
 Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.2](https://www.w3.org/TR/WCAG22/) am 2026-12-03 gelesen, insbesondere [1.4.10 Reflow](https://www.w3.org/TR/WCAG22/#reflow), [2.1.1 Keyboard](https://www.w3.org/TR/WCAG22/#keyboard) und [1.4.3 Contrast Minimum](https://www.w3.org/TR/WCAG22/#contrast-minimum). Die Zahlen/Prüfgrundlagen bei NFR-003/NFR-005 sind daraus begründete **Entwurfsvorschläge**, keine eigenmächtig verbindlichen Zielwerte oder vollständige Konformitätszusage. Eine rechtliche Bewertung ist nicht Bestandteil.
 
@@ -19,7 +19,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013), [FR-027](functional-requirements.md#fr-027) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02) |
 | Akzeptanzkriterien | [AC-NFR-001](acceptance-criteria.md#ac-nfr-001); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-002
 
@@ -34,7 +34,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02) |
 | Akzeptanzkriterien | [AC-NFR-002](acceptance-criteria.md#ac-nfr-002); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-003
 
@@ -49,7 +49,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-027](functional-requirements.md#fr-027) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02) |
 | Akzeptanzkriterien | [AC-NFR-003](acceptance-criteria.md#ac-nfr-003); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-004
 
@@ -64,7 +64,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-027](functional-requirements.md#fr-027) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02) |
 | Akzeptanzkriterien | [AC-NFR-004](acceptance-criteria.md#ac-nfr-004); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-005
 
@@ -79,7 +79,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-007](functional-requirements.md#fr-007), [FR-026](functional-requirements.md#fr-026) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02) |
 | Akzeptanzkriterien | [AC-NFR-005](acceptance-criteria.md#ac-nfr-005); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-006
 
@@ -94,7 +94,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02) |
 | Akzeptanzkriterien | [AC-NFR-006](acceptance-criteria.md#ac-nfr-006); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-007
 
@@ -109,7 +109,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02) |
 | Akzeptanzkriterien | [AC-NFR-007](acceptance-criteria.md#ac-nfr-007); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-008
 
@@ -124,7 +124,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-007](functional-requirements.md#fr-007) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02); weitere offene Registerfragen: O03 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-NFR-008](acceptance-criteria.md#ac-nfr-008); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-009
 
@@ -139,7 +139,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-056](functional-requirements.md#fr-056), [FR-058](functional-requirements.md#fr-058) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02); weitere offene Registerfragen: O04 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-NFR-009](acceptance-criteria.md#ac-nfr-009); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R2; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-010
 
@@ -154,7 +154,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-056](functional-requirements.md#fr-056) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02); weitere offene Registerfragen: O04 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-NFR-010](acceptance-criteria.md#ac-nfr-010); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R2; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-011
 
@@ -169,7 +169,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-001](functional-requirements.md#fr-001) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02) |
 | Akzeptanzkriterien | [AC-NFR-011](acceptance-criteria.md#ac-nfr-011); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-012
 
@@ -184,7 +184,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-026](functional-requirements.md#fr-026) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-NFR-012](acceptance-criteria.md#ac-nfr-012); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-013
 
@@ -199,7 +199,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-057](functional-requirements.md#fr-057), [FR-058](functional-requirements.md#fr-058) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02); weitere offene Registerfragen: O04 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-NFR-013](acceptance-criteria.md#ac-nfr-013); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R2; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-014
 
@@ -214,7 +214,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-001](functional-requirements.md#fr-001), [FR-027](functional-requirements.md#fr-027) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02) |
 | Akzeptanzkriterien | [AC-NFR-014](acceptance-criteria.md#ac-nfr-014); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Offen: Messgrenze und Referenzumgebung über O08 festzulegen |
+| Status | Grundlage angenommen; Messgrenze/Referenzumgebung weiterhin offen (O08-Teilfrage), kein C-Must-have |
 
 ## NFR-015
 
@@ -229,7 +229,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02); weitere offene Registerfragen: O03, O11 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-NFR-015](acceptance-criteria.md#ac-nfr-015); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-016
 
@@ -244,7 +244,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02); weitere offene Registerfragen: O03 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-NFR-016](acceptance-criteria.md#ac-nfr-016); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-017
 
@@ -259,7 +259,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-013](functional-requirements.md#fr-013) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02); weitere offene Registerfragen: O04 ([Register](../decisions/open-decisions.md)) |
 | Akzeptanzkriterien | [AC-NFR-017](acceptance-criteria.md#ac-nfr-017); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-018
 
@@ -274,7 +274,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-014](functional-requirements.md#fr-014), [FR-015](functional-requirements.md#fr-015) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02) |
 | Akzeptanzkriterien | [AC-NFR-018](acceptance-criteria.md#ac-nfr-018); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-019
 
@@ -289,7 +289,7 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-022](functional-requirements.md#fr-022), [FR-027](functional-requirements.md#fr-027) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02) |
 | Akzeptanzkriterien | [AC-NFR-019](acceptance-criteria.md#ac-nfr-019); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R0; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |
 
 ## NFR-020
 
@@ -304,4 +304,4 @@ Für responsive Darstellung, Tastatur und Kontrast wurde die offizielle [WCAG 2.
 | Abhängigkeiten | [FR-024](functional-requirements.md#fr-024) (soweit in der Variante enthalten); [DP-O08](decision-proposals.md#dp-o08), [DP-O02](decision-proposals.md#dp-o02), [DP-O14](decision-proposals.md#dp-o14) |
 | Akzeptanzkriterien | [AC-NFR-020](acceptance-criteria.md#ac-nfr-020); zukünftige Prüfung, nicht ausgeführt |
 | Release-Zuordnung (Vorschlag) | R1; funktionsbezogen, bei jeder Erweiterung erneut prüfen |
-| Status | Entwurf; nicht fachlich freigegeben |
+| Status | Fachliche Qualitätsgrundlage durch Auftrag 004 angenommen (D018); Detailprüfstrategie und Implementierung ausstehend |

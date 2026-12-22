@@ -25,7 +25,7 @@ Empfohlene Statusfolge für Issues, zunächst ohne eingerichtete Automation: **O
 2. huckrima prüft Änderungen und offene Punkte; bei Bedarf folgt Nacharbeit auf demselben Branch.
 3. Die ausdrückliche fachliche Freigabe wird im PR oder mit eindeutigem Bezug auf den PR und seinen geprüften Stand dokumentiert. Nachträgliche inhaltliche Änderungen erfordern erneute Prüfung.
 4. Ein Merge erfolgt erst nach dieser Freigabe und innerhalb eines entsprechenden Auftrags. **Arbeitsauftrag 001 endet vor dem Merge.** Auto-Merge wird für ihn nicht aktiviert.
-5. Nach einem später genehmigten Merge werden Issue-Abschluss und Projektstatus dokumentiert. Bis dahin bleibt INIT-001 offen und P01 zur Abnahme.
+5. Nach einem später genehmigten Merge werden Issue-Abschluss und Projektstatus dokumentiert. Bis zum jeweils genehmigten Abschluss bleibt das betreffende Arbeitspaket zur Prüfung. INIT-001/P01 sind inzwischen angenommen; der aktuelle Stand wird in der Roadmap und im Entscheidungsprotokoll fortgeschrieben.
 
 Ein eigener PR kann nicht als unabhängige Zweitprüfung behandelt werden. GitHubs Möglichkeiten für formale Reviews ersetzen die fachliche Entscheidung nicht. Es werden keine Reviews simuliert und keine Prüfungsvorgaben umgangen.
 

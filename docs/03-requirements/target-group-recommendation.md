@@ -1,8 +1,8 @@
 # Empfehlung für Zielgruppen und Nutzungssituationen
 
-Stand: 2026-12-03 · REQ-001 · Übergang P02 → P03 · **Entwurf zur fachlichen Prüfung, keine Implementierungsfreigabe.**
+Stand: 2026-12-03 · REQ-001 nach Auftrag 004: fachliche Anforderungsbasis angenommen, MVP C (37 FR / 18 NFR) freigegeben. Neue P04-Detailregeln bleiben zur Prüfung; keine Implementierungsfreigabe.
 
-Priorisiert werden **Situationen**, keine demografischen Merkmale. Z01–Z06 stammen aus RES-001 und bleiben Hypothesen. Die folgende Empfehlung R07 ist eine konzeptionelle Einschätzung, kein empirisch bestätigtes Segment oder abschließender O01-Beschluss. [Marktgrundlage](../02-research/target-group-hypotheses.md) und [Problemhypothesen H01–H07](../02-research/problem-validation.md) bleiben in ihrer Evidenzgrenze gültig.
+Priorisiert werden **Situationen**, keine demografischen Merkmale. Z01–Z06 stammen aus RES-001 und bleiben Hypothesen. Die konzeptionelle Priorisierung R07 wurde mit Auftrag 004 als O01-Beschluss angenommen (D014); sie ist weiterhin kein empirisch bestätigtes Segment. [Marktgrundlage](../02-research/target-group-hypotheses.md) und [Problemhypothesen H01–H07](../02-research/problem-validation.md) bleiben in ihrer Evidenzgrenze gültig.
 
 | Hypothese | Relevante Situationen | Empfehlung für erste Version | Begründung / Gegenargument |
 | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Priorisiert werden **Situationen**, keine demografischen Merkmale. Z01–Z06 sta
 | Z05 – Abwechslung | SZ06/SZ07/SZ21 | Sekundär, über manuelle Kategorienwahl mitbedienbar | Keine automatische Abwechslungsquote; Vielfalt und nachhaltige Nutzung sind nicht untersucht. |
 | Z04 – neue Hobbys/Interessen | SZ03/SZ09/SZ19 | Sekundärer Einstieg über Kategorien/Basisinteressen; langfristig zentraler eigener Pfad | Das differenzierte Interessen-/Erfahrungsprofil wird nicht aufgegeben, aber nicht vollständig ins erste MVP gedrängt. |
 
-## Empfehlung R07
+## Mit Auftrag 004 angenommene Priorisierung R07
 
 Die erste Version sollte zwei unabhängig benutzbare Situationen verbinden: **eine passende Idee jetzt auswählen** und **eine eigene lockere Woche gestalten**. Budget/Ausrüstung sind Querbedingungen, keine demografische Zielgruppe. Primär sind damit Z01 und Z06 mit besonderer Prüfung von Z03; Z02/Z04/Z05 sind sekundär, ohne ihre langfristige Bedeutung zu verlieren.
 
@@ -47,4 +47,4 @@ Die Tabelle ist eine **konzeptionelle Szenarioanalyse**, kein praktisch ausgefü
 | [SZ20](use-cases.md#sz20) | Quelle/Datum bei Idee notieren | Öffnung/Wetter aktuell selbst recherchieren | Termin ersetzt keine Quellenprüfung | Nur bestätigte Optionen verwenden | Spezialplattformen bieten konkrete Teilinformationen |
 | [SZ21](use-cases.md#sz21) | Liste manuell aktualisieren | Änderungen selbst prüfen | Termine gesondert anpassen | Optionen vor nächster Ziehung pflegen | Personalisierung dokumentiert; nicht alle Folgen von Änderungen verifiziert |
 
-Produkt-IDs P01 usw. bezeichnen den [RES-001-Katalog](../02-research/market-overview.md), nicht Projektphasen. Die Unterschiede sind Arbeitsannahmen; kein Zeitgewinn oder Nutzervorteil wurde gemessen. O01 bleibt offen, Entscheidungsvorlage: [DP-O01](decision-proposals.md#dp-o01).
+Produkt-IDs P01 usw. bezeichnen den [RES-001-Katalog](../02-research/market-overview.md), nicht Projektphasen. Die Unterschiede sind Arbeitsannahmen; kein Zeitgewinn oder Nutzervorteil wurde gemessen. O01 ist als bedürfnisbezogene Priorisierung und POS04/POS05-Verbindung entschieden, ohne Marktvalidierung. Historische Entscheidungsgrundlage: [DP-O01](decision-proposals.md#dp-o01).
